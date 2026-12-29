@@ -166,3 +166,14 @@ section .wrap {width:min(100%,var(--width))}
   .footer-bottom span {flex:1 1 240px}
   .footer-social a {width:44px; height:44px}
 }
+
+/* One entrance per block. Content stays visible without JavaScript. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  [data-reveal].is-revealing {
+    animation:shift-reveal var(--reveal-duration,950ms) cubic-bezier(.22,.6,.24,1) var(--reveal-delay,0ms) backwards;
+  }
+  @keyframes shift-reveal {
+    from {opacity:0; translate:0 var(--reveal-distance,26px); scale:var(--reveal-scale,1)}
+    to {opacity:1; translate:0 0; scale:1}
+  }
+}

@@ -1,3 +1,5 @@
+@import url("/vendor/lenis.css");
+html.lenis {scroll-behavior:auto}
 .cmp{border-collapse:separate;border-spacing:0;overflow:clip}
 @media (max-width:640px){.cmp{min-width:0!important;table-layout:fixed;font-size:14px!important}.cmp th,.cmp td{padding:12px 8px!important;font-size:inherit!important}
 .pk{min-width:590px!important;font-size:14px!important}.pk th:first-child{position:sticky;left:0;z-index:1;background:#fff;border-right:1px solid var(--line)}.pk thead th:first-child{width:21%!important}
@@ -144,4 +146,14 @@ aside a:hover,aside a:first-of-type {background:var(--lime); color:var(--ink); f
   font-size:11px;
   font-weight:600;
   line-height:1.1;
+}
+
+#dashboard[data-reveal] {
+  --reveal-duration:1200ms;
+  --reveal-distance:40px;
+  --reveal-scale:.975;
+  transform-origin:center top;
+}
+@media(max-width:767px) {
+  [data-reveal], #dashboard[data-reveal] {--reveal-distance:14px}
 }
