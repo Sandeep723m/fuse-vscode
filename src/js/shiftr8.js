@@ -112,7 +112,6 @@ const menu = document.querySelector('#menu');
 function showMenu(open) {
   toggle.setAttribute('aria-expanded', String(open));
   menu.classList.toggle('open', open);
-  updateMobileTrial();
   toggle.textContent = open ? '×' : '☰';
 }
 toggle.onclick = () => showMenu(!menu.classList.contains('open'));
@@ -135,39 +134,3 @@ function updateNavigation() {
 }
 window.addEventListener('scroll', updateNavigation, {passive:true});
 updateNavigation();
-
-// Show the trial button in either scroll direction on compact layouts.
-const mobileLayout = matchMedia('(max-width: 900px)');
-const mobileTrial = document.querySelector('.mobile-trial');
-const secondSection = document.querySelector('main > section:nth-of-type(2)');
-const registration = document.querySelector('#start');
-const header = document.querySelector('#site');
-
-// Measure the resting position, independent of the button's slide animation.
-function trialWouldCoverControl() {
-  const bottom = window.innerHeight - parseFloat(getComputedStyle(mobileTrial).bottom);
-  const top = bottom - mobileTrial.offsetHeight;
-  const left = (window.innerWidth - mobileTrial.offsetWidth) / 2;
-  const right = left + mobileTrial.offsetWidth;
-  const clearance = 20;
-  for (const control of document.querySelectorAll('main section:not(#top, #start) :is(a, button)')) {
-    const rect = control.getBoundingClientRect();
-    if (rect.bottom > top - clearance && rect.top < bottom + clearance &&
-        rect.right > left && rect.left < right) return true;
-  }
-  return false;
-}
-
-function updateMobileTrial() {
-  const visible = mobileLayout.matches &&
-    !menu.classList.contains('open') &&
-    secondSection.getBoundingClientRect().top <= header.getBoundingClientRect().bottom &&
-    registration.getBoundingClientRect().top >= window.innerHeight &&
-    !trialWouldCoverControl();
-  mobileTrial.toggleAttribute('inert', !visible);
-}
-
-window.addEventListener('scroll', updateMobileTrial, {passive:true});
-window.addEventListener('resize', updateMobileTrial);
-document.addEventListener('animationend', updateMobileTrial);
-new ResizeObserver(updateMobileTrial).observe(document.querySelector('main'));

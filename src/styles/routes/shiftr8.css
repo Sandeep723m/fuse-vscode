@@ -181,25 +181,3 @@ aside a:hover,aside a:first-of-type {background:var(--lime); color:var(--ink); f
 @media(max-width:767px) {
   [data-reveal], #dashboard[data-reveal] {--reveal-distance:14px}
 }
-
-.mobile-trial {display:none}
-@media (max-width:900px) {
-  .mobile-trial {
-    display:inline-flex;
-    position:fixed;
-    z-index:9;
-    left:50%;
-    bottom:calc(18px + env(safe-area-inset-bottom, 0px));
-    translate:-50% 0;
-    min-height:50px;
-    padding:12px 26px;
-    white-space:nowrap;
-    box-shadow:0 6px 22px rgb(28 63 58 / 22%);
-    transition:opacity 240ms ease, translate 340ms cubic-bezier(.2,.75,.25,1);
-  }
-  .mobile-trial[inert] {
-    opacity:0;
-    translate:-50% calc(100% + 36px + env(safe-area-inset-bottom, 0px));
-    pointer-events:none;
-  }
-}
