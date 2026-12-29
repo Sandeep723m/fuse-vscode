@@ -2,8 +2,8 @@
 html.lenis {scroll-behavior:auto}
 .cmp{border-collapse:separate;border-spacing:0;overflow:clip}
 @media (max-width:640px){.cmp{min-width:0!important;table-layout:fixed;font-size:14px!important}.cmp th,.cmp td{padding:12px 8px!important;font-size:inherit!important}
-.pk{min-width:590px!important;font-size:14px!important}.pk th:first-child{position:sticky;left:0;z-index:1;background:#fff;border-right:1px solid var(--line)}.pk thead th:first-child{width:21%!important}
-.swipe{display:block!important}.bill{min-height:0!important}}
+.pk{min-width:590px!important;font-size:14px!important}.pk thead th:first-child{width:21%!important}
+.bill{min-height:0!important}}
 .cmp tbody tr:last-child th,.cmp tbody tr:last-child td{border-bottom:0}
 [hidden]{display:none!important}
 
@@ -75,7 +75,10 @@ aside a:hover,aside a:first-of-type {background:var(--lime); color:var(--ink); f
   .toolbar h2 {font-size:22px}
   .toolbar {margin-bottom:14px}
   .stats {gap:6px}
-  .metric {font-size:13px; padding:10px; line-height:1.2}
+  .metric {font-size:13px; padding:10px; line-height:1.2; display:flex; flex-direction:column}
+  .metric div {margin-top:auto; padding-top:12px}
+  .gauge,#pending {font-size:13px}
+  .details .button {font-size:16px; min-height:44px}
   .metric div {font-size:22px}
   .spark {position:static; display:block; width:100%; height:34px; margin-top:5px}
   #queue {grid-template-columns:1fr}
@@ -99,7 +102,27 @@ aside a:hover,aside a:first-of-type {background:var(--lime); color:var(--ink); f
 .pk tbody td:is(:nth-child(2),:nth-child(5)) {background:var(--tint)}
 .pk tbody td:nth-child(5) {font-weight:600}
 .cmp tbody tr:last-child :is(th,td) {border-bottom:none}
-@media(max-width:640px) {.cmp {overflow-wrap:anywhere}}
+/* Keep words intact in the CRM comparison and scroll only the package matrix. */
+@media(max-width:1000px) {
+  .pk th:first-child {position:sticky; left:0; z-index:1; background:var(--white); border-right:1px solid var(--line)}
+  .swipe {display:block!important}
+}
+@media(max-width:767px) {
+  .cmp:not(.pk) {min-width:0!important}
+  .plan-cards h3 {font-size:22px!important}
+  .plan-cards .growth-heading span {font-size:13px}
+}
+@media(max-width:540px) {
+  .plan-cards > div {flex-basis:100%!important}
+  #calendar {--slot-columns:repeat(2,minmax(0,1fr))}
+  [data-list="slots"] button:only-child {grid-column:1/-1}
+}
+@media(max-width:380px) {
+  .cmp:not(.pk) th:first-child {width:28%!important}
+  .cmp:not(.pk) th:nth-child(2) {width:34%!important}
+  .cmp:not(.pk) th:last-child {width:38%!important}
+  .cmp:not(.pk) :is(td,th) {padding-inline:5px!important}
+}
 @media (min-width:768px) and (max-width:1150px) {
   .spark {width:29%; right:10px}
   .metric {padding:14px}

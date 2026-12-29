@@ -136,28 +136,38 @@ function updateNavigation() {
 window.addEventListener('scroll', updateNavigation, {passive:true});
 updateNavigation();
 
-// Match the compact header and ignore small changes from touch scrolling.
+// Show the trial button in either scroll direction on compact layouts.
 const mobileLayout = matchMedia('(max-width: 900px)');
 const mobileTrial = document.querySelector('.mobile-trial');
 const secondSection = document.querySelector('main > section:nth-of-type(2)');
 const registration = document.querySelector('#start');
 const header = document.querySelector('#site');
-let lastPosition = window.scrollY;
-let scrollingDown = false;
+
+// Measure the resting position, independent of the button's slide animation.
+function trialWouldCoverControl() {
+  const bottom = window.innerHeight - parseFloat(getComputedStyle(mobileTrial).bottom);
+  const top = bottom - mobileTrial.offsetHeight;
+  const left = (window.innerWidth - mobileTrial.offsetWidth) / 2;
+  const right = left + mobileTrial.offsetWidth;
+  const clearance = 20;
+  for (const control of document.querySelectorAll('main section:not(#top, #start) :is(a, button)')) {
+    const rect = control.getBoundingClientRect();
+    if (rect.bottom > top - clearance && rect.top < bottom + clearance &&
+        rect.right > left && rect.left < right) return true;
+  }
+  return false;
+}
 
 function updateMobileTrial() {
-  const position = Math.max(0, window.scrollY);
-  const delta = position - lastPosition;
-  if (Math.abs(delta) >= 5) {
-    scrollingDown = delta > 0;
-    lastPosition = position;
-  }
-  const visible = mobileLayout.matches && scrollingDown &&
+  const visible = mobileLayout.matches &&
     !menu.classList.contains('open') &&
     secondSection.getBoundingClientRect().top <= header.getBoundingClientRect().bottom &&
-    registration.getBoundingClientRect().top >= window.innerHeight;
+    registration.getBoundingClientRect().top >= window.innerHeight &&
+    !trialWouldCoverControl();
   mobileTrial.toggleAttribute('inert', !visible);
 }
 
 window.addEventListener('scroll', updateMobileTrial, {passive:true});
 window.addEventListener('resize', updateMobileTrial);
+document.addEventListener('animationend', updateMobileTrial);
+new ResizeObserver(updateMobileTrial).observe(document.querySelector('main'));
