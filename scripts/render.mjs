@@ -21,7 +21,7 @@ export function render(route){
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(route.title)}</title>
 <meta name="description" content="${esc(route.description)}">
-<link rel="icon" href="/assets/images/orbit.svg">
+<link rel="icon" type="image/svg+xml" sizes="any" href="/assets/images/ShiftOrbits_Lime_Icon.svg">
 <link rel="preload" href="/assets/fonts/Figtree.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/styles/shift-orbits.css">
 <link rel="stylesheet" href="/styles/routes/${route.id}.css">
