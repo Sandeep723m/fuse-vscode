@@ -1,0 +1,26 @@
+/* Independent state, interaction and accessibility layer. Source-layout CSS is unchanged apart from local tokens/assets. */
+:root {color-scheme:light;scroll-behavior:smooth;}
+body {overflow-x:hidden}
+[hidden] {display:none!important}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible {outline:2px solid var(--color-blue-action,#1168ea); outline-offset:3px}
+.local-nav-trigger{cursor:pointer!important}
+.local-popover{position:fixed;z-index:10000;min-width:300px;width:min(420px,calc(100vw - 32px));padding:12px;background:#fff;border:1px solid #eaeaea;border-radius:16px;box-shadow:0 12px 42px #0413191f;font-family:var(--font-display);font-size:15px;color:var(--color-ink-primary,#041319)}
+.local-popover a,.local-mobile-menu a{display:block;padding:13px 14px;border-radius:10px;color:var(--color-ink-primary,#041319);text-decoration:none;font-weight:500;line-height:1.35}
+.local-popover a:hover,.local-popover a:focus-visible,.local-mobile-menu a:hover{background:var(--color-cyan-tint,#f2fbfd);color:var(--color-blue-action,#1168ea)}
+.local-popover small{display:block;color:var(--color-ink-muted,#797c86);font-weight:400;font-size:12px;margin-top:3px}
+.local-mobile-menu{position:fixed;z-index:10000;inset:70px 12px 12px;max-height:calc(100dvh - 82px);overflow:auto;background:white;box-shadow:0 12px 40px #0413191a;border:1px solid #eaeaea;border-radius:16px;padding:12px 16px;font:15px/1.4 var(--font-display);color:#041319;}
+.local-mobile-menu details{border-bottom:1px solid #eaeaea;padding:8px 0;}
+.local-mobile-menu summary{font-weight:600;padding:11px 12px;cursor:pointer;}
+.local-mobile-menu .local-primary{margin:12px 0;text-align:center;background:#041319;color:#fff}
+[data-local-form] button:not([disabled]){cursor:pointer}[data-local-form].local-form-ready button{opacity:1!important;pointer-events:auto!important;cursor:pointer!important}
+.local-form-feedback{font-family:var(--font-body);font-size:12px;color:#248830;display:block;line-height:1.5;max-width:100%;margin:8px 0}
+.local-toast{position:fixed;z-index:11000;bottom:18px;left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 28px);padding:13px 18px;border:1px solid #eaeaea;border-radius:12px;background:white;color:#041319;box-shadow:0 8px 30px #04131926;font:14px/1.4 var(--font-display)}
+.local-faq-answer{font:400 16px/1.55 var(--font-body);color:#45474d;width:100%;padding:0 0 0;overflow:hidden}
+[data-component^="Question "][data-highlight]{cursor:pointer}
+.custom-slider-dot{cursor:pointer;transition:background .25s,width .25s}
+[data-animate]{will-change:transform,opacity}
+[data-ticker]{will-change:transform}
+.local-auth{min-height:100svh;background:#f2fbfd;padding:48px 24px;font-family:var(--font-display);color:#041319;display:grid;place-content:center;justify-items:center;gap:30px;}
+.local-auth-logo{font-size:31px;font-weight:700;text-decoration:none;color:#041319}.local-auth-card{background:white;border:1px solid #eaeaea;border-radius:24px;padding:32px;max-width:440px;display:flex;flex-direction:column;gap:18px;box-shadow:0 16px 45px #0413190b}.local-auth h1{font-size:34px;letter-spacing:-.04em;font-weight:500}.local-auth p{font-size:15px;line-height:1.6;color:#45474d}.local-auth a:not(.local-primary){color:#041319}.local-eyebrow{font-size:12px;font-weight:600;color:#0177cc}.local-primary{background:#041319;color:white;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;padding:14px 20px;border-radius:12px;font-weight:500}
+.local-empty{font:16px/1.5 var(--font-body);color:#45474d;text-align:center;padding:32px;width:100%}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}

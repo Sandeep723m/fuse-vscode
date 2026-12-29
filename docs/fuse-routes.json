@@ -1,0 +1,1240 @@
+[
+  {
+    "path": "/",
+    "id": "home",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero Section",
+        "file": "02-hero-section.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "03-desktop-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "04-tablet-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "05-phone-responsive.html"
+      },
+      {
+        "name": "Features Overview Section",
+        "file": "06-features-overview-section.html"
+      },
+      {
+        "name": "Feature Details Section",
+        "file": "07-feature-details-section.html"
+      },
+      {
+        "name": "Metrics Section",
+        "file": "08-metrics-section.html"
+      },
+      {
+        "name": "Integrations Section",
+        "file": "09-integrations-section.html"
+      },
+      {
+        "name": "CFO Standards Section",
+        "file": "10-cfo-standards-section.html"
+      },
+      {
+        "name": "How It Works Section",
+        "file": "11-how-it-works-section.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "12-desktop-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "13-tablet-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "14-phone-responsive.html"
+      },
+      {
+        "name": "Pricing Section",
+        "file": "15-pricing-section.html"
+      }
+    ],
+    "appearLayers": 10,
+    "cssBytes": 291708
+  },
+  {
+    "path": "/pricing",
+    "id": "pricing",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero",
+        "file": "02-hero.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "03-desktop-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "04-tablet-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "05-phone-responsive.html"
+      },
+      {
+        "name": "Compare Plans Section",
+        "file": "06-compare-plans-section.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "07-desktop-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "08-tablet-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "09-phone-responsive.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 165374
+  },
+  {
+    "path": "/customer-stories",
+    "id": "customer-stories",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Hero",
+        "file": "01-hero.html"
+      },
+      {
+        "name": "Compare Plans Section",
+        "file": "02-compare-plans-section.html"
+      },
+      {
+        "name": "Header-spacer",
+        "file": "03-header-spacer.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 150176
+  },
+  {
+    "path": "/integrations",
+    "id": "integrations",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Integrations Section",
+        "file": "02-integrations-section.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 130606
+  },
+  {
+    "path": "/about",
+    "id": "about",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero Section",
+        "file": "02-hero-section.html"
+      },
+      {
+        "name": "Metrics Section",
+        "file": "03-metrics-section.html"
+      },
+      {
+        "name": "Our Story Section",
+        "file": "04-our-story-section.html"
+      },
+      {
+        "name": "Our Mission Section",
+        "file": "05-our-mission-section.html"
+      },
+      {
+        "name": "Team Section",
+        "file": "06-team-section.html"
+      },
+      {
+        "name": "Our Values Section",
+        "file": "07-our-values-section.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 141821
+  },
+  {
+    "path": "/career",
+    "id": "career",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero Section",
+        "file": "02-hero-section.html"
+      },
+      {
+        "name": "Work Culture Section",
+        "file": "03-work-culture-section.html"
+      },
+      {
+        "name": "Why Fuse Section",
+        "file": "04-why-fuse-section.html"
+      },
+      {
+        "name": "Open Positions Section",
+        "file": "05-open-positions-section.html"
+      },
+      {
+        "name": "Life At Fuse Section",
+        "file": "06-life-at-fuse-section.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 137012
+  },
+  {
+    "path": "/blog",
+    "id": "blog",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Hero Section",
+        "file": "01-hero-section.html"
+      }
+    ],
+    "appearLayers": 6,
+    "cssBytes": 131025
+  },
+  {
+    "path": "/contact",
+    "id": "contact",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Hero",
+        "file": "01-hero.html"
+      },
+      {
+        "name": "Header-spacer",
+        "file": "02-header-spacer.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 132324
+  },
+  {
+    "path": "/product/expense-management",
+    "id": "product-expense-management",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero",
+        "file": "02-hero.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "03-desktop-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "04-tablet-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "05-phone-responsive.html"
+      },
+      {
+        "name": "Smart Expenses",
+        "file": "06-smart-expenses.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "07-desktop-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "08-tablet-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "09-phone-responsive.html"
+      },
+      {
+        "name": "Features",
+        "file": "10-features.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 168620
+  },
+  {
+    "path": "/product/budget-control",
+    "id": "product-budget-control",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero",
+        "file": "02-hero.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "03-desktop-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "04-phone-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "05-tablet-responsive.html"
+      },
+      {
+        "name": "Smart Expenses",
+        "file": "06-smart-expenses.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "07-desktop-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "08-phone-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "09-tablet-responsive.html"
+      },
+      {
+        "name": "Features",
+        "file": "10-features.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 169973
+  },
+  {
+    "path": "/product/payment-invoicing",
+    "id": "product-payment-invoicing",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero",
+        "file": "02-hero.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "03-desktop-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "04-phone-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "05-tablet-responsive.html"
+      },
+      {
+        "name": "Smart Expenses",
+        "file": "06-smart-expenses.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "07-desktop-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "08-phone-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "09-tablet-responsive.html"
+      },
+      {
+        "name": "Features",
+        "file": "10-features.html"
+      }
+    ],
+    "appearLayers": 1,
+    "cssBytes": 165085
+  },
+  {
+    "path": "/product/accounting-sync",
+    "id": "product-accounting-sync",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero",
+        "file": "02-hero.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "03-desktop-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "04-tablet-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "05-phone-responsive.html"
+      },
+      {
+        "name": "Smart Expenses",
+        "file": "06-smart-expenses.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "07-desktop-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "08-tablet-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "09-phone-responsive.html"
+      },
+      {
+        "name": "Features",
+        "file": "10-features.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 164782
+  },
+  {
+    "path": "/solution/saas-companies",
+    "id": "solution-saas-companies",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero",
+        "file": "02-hero.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "03-desktop-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "04-tablet-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "05-phone-responsive.html"
+      },
+      {
+        "name": "Capabilities",
+        "file": "06-capabilities.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "07-desktop-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "08-tablet-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "09-phone-responsive.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "10-desktop-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "11-tablet-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "12-phone-responsive.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 169197
+  },
+  {
+    "path": "/solution/healthcare",
+    "id": "solution-healthcare",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero",
+        "file": "02-hero.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "03-desktop-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "04-phone-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "05-tablet-responsive.html"
+      },
+      {
+        "name": "Capabilities",
+        "file": "06-capabilities.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "07-desktop-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "08-phone-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "09-tablet-responsive.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "10-desktop-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "11-phone-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "12-tablet-responsive.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 168387
+  },
+  {
+    "path": "/solution/professional-services",
+    "id": "solution-professional-services",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero",
+        "file": "02-hero.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "03-desktop-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "04-phone-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "05-tablet-responsive.html"
+      },
+      {
+        "name": "Capabilities",
+        "file": "06-capabilities.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "07-desktop-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "08-phone-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "09-tablet-responsive.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "10-desktop-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "11-phone-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "12-tablet-responsive.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 168696
+  },
+  {
+    "path": "/solution/startups",
+    "id": "solution-startups",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero",
+        "file": "02-hero.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "03-desktop-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "04-tablet-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "05-phone-responsive.html"
+      },
+      {
+        "name": "Growing With Fuse",
+        "file": "06-growing-with-fuse.html"
+      },
+      {
+        "name": "Quick Setup",
+        "file": "07-quick-setup.html"
+      },
+      {
+        "name": "Metrics Section",
+        "file": "08-metrics-section.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "09-desktop-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "10-tablet-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "11-phone-responsive.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "12-desktop-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "13-tablet-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "14-phone-responsive.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 172082
+  },
+  {
+    "path": "/solution/scale-ups",
+    "id": "solution-scale-ups",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero",
+        "file": "02-hero.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "03-desktop-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "04-tablet-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "05-phone-responsive.html"
+      },
+      {
+        "name": "Powering Growth",
+        "file": "06-powering-growth.html"
+      },
+      {
+        "name": "Quick Setup",
+        "file": "07-quick-setup.html"
+      },
+      {
+        "name": "Metrics Section",
+        "file": "08-metrics-section.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "09-desktop-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "10-tablet-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "11-phone-responsive.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "12-desktop-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "13-tablet-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "14-phone-responsive.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 172523
+  },
+  {
+    "path": "/solution/enterprise",
+    "id": "solution-enterprise",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero",
+        "file": "02-hero.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "03-desktop-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "04-phone-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "05-tablet-responsive.html"
+      },
+      {
+        "name": "Trusted At Scale",
+        "file": "06-trusted-at-scale.html"
+      },
+      {
+        "name": "Enterprise Ready",
+        "file": "07-enterprise-ready.html"
+      },
+      {
+        "name": "Metrics Section",
+        "file": "08-metrics-section.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "09-desktop-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "10-phone-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "11-tablet-responsive.html"
+      },
+      {
+        "name": "Desktop responsive",
+        "file": "12-desktop-responsive.html"
+      },
+      {
+        "name": "Phone responsive",
+        "file": "13-phone-responsive.html"
+      },
+      {
+        "name": "Tablet responsive",
+        "file": "14-tablet-responsive.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 171831
+  },
+  {
+    "path": "/security",
+    "id": "security",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero",
+        "file": "02-hero.html"
+      },
+      {
+        "name": "Security & Compliance",
+        "file": "03-security-compliance.html"
+      },
+      {
+        "name": "Certifications & Compliance",
+        "file": "04-certifications-compliance.html"
+      },
+      {
+        "name": "Access Control",
+        "file": "05-access-control.html"
+      },
+      {
+        "name": "Data Handling",
+        "file": "06-data-handling.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 147095
+  },
+  {
+    "path": "/changelog",
+    "id": "changelog",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "fuse-e918h-container",
+        "file": "02-fuse-e918h-container.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 131800
+  },
+  {
+    "path": "/terms-of-service",
+    "id": "terms-of-service",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Main/Hero Tab",
+        "file": "02-main-hero-tab.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 128062
+  },
+  {
+    "path": "/privacy-policy",
+    "id": "privacy-policy",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Main/Hero Tab",
+        "file": "02-main-hero-tab.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 131504
+  },
+  {
+    "path": "/cookie-policy",
+    "id": "cookie-policy",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Main/Hero Tab",
+        "file": "02-main-hero-tab.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 130747
+  },
+  {
+    "path": "/blog/how-to-fix-costly-manual-expense-reports",
+    "id": "blog-how-to-fix-costly-manual-expense-reports",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero Section",
+        "file": "02-hero-section.html"
+      },
+      {
+        "name": "Overview",
+        "file": "03-overview.html"
+      },
+      {
+        "name": "Related stories Section",
+        "file": "04-related-stories-section.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 158816
+  },
+  {
+    "path": "/blog/build-a-zero-based-startup-budget-for-2026",
+    "id": "blog-build-a-zero-based-startup-budget-for-2026",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero Section",
+        "file": "02-hero-section.html"
+      },
+      {
+        "name": "Overview",
+        "file": "03-overview.html"
+      },
+      {
+        "name": "Related stories Section",
+        "file": "04-related-stories-section.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 158816
+  },
+  {
+    "path": "/blog/5-time-saving-accounting-tools-for-2026",
+    "id": "blog-5-time-saving-accounting-tools-for-2026",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero Section",
+        "file": "02-hero-section.html"
+      },
+      {
+        "name": "Overview",
+        "file": "03-overview.html"
+      },
+      {
+        "name": "Related stories Section",
+        "file": "04-related-stories-section.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 158816
+  },
+  {
+    "path": "/blog/cfo-guide-to-spend-control-without-delays",
+    "id": "blog-cfo-guide-to-spend-control-without-delays",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero Section",
+        "file": "02-hero-section.html"
+      },
+      {
+        "name": "Overview",
+        "file": "03-overview.html"
+      },
+      {
+        "name": "Related stories Section",
+        "file": "04-related-stories-section.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 158816
+  },
+  {
+    "path": "/blog/why-finance-teams-drop-spreadsheets",
+    "id": "blog-why-finance-teams-drop-spreadsheets",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero Section",
+        "file": "02-hero-section.html"
+      },
+      {
+        "name": "Overview",
+        "file": "03-overview.html"
+      },
+      {
+        "name": "Related stories Section",
+        "file": "04-related-stories-section.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 158816
+  },
+  {
+    "path": "/blog/soc-2-guide-for-series-a-startups",
+    "id": "blog-soc-2-guide-for-series-a-startups",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero Section",
+        "file": "02-hero-section.html"
+      },
+      {
+        "name": "Overview",
+        "file": "03-overview.html"
+      },
+      {
+        "name": "Related stories Section",
+        "file": "04-related-stories-section.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 158816
+  },
+  {
+    "path": "/customer-stories/how-orion-ventures-unified-14-portfolio-companies.",
+    "id": "customer-stories-how-orion-ventures-unified-14-portfolio-companies",
+    "title": "How Orion Ventures unified 14 portfolio companies. - Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero Section",
+        "file": "02-hero-section.html"
+      },
+      {
+        "name": "Overview",
+        "file": "03-overview.html"
+      },
+      {
+        "name": "Related stories Section",
+        "file": "04-related-stories-section.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 155271
+  },
+  {
+    "path": "/customer-stories/how-meridian-health-eliminated-policy-violations.",
+    "id": "customer-stories-how-meridian-health-eliminated-policy-violations",
+    "title": "How Meridian Health eliminated policy violations. - Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero Section",
+        "file": "02-hero-section.html"
+      },
+      {
+        "name": "Overview",
+        "file": "03-overview.html"
+      },
+      {
+        "name": "Related stories Section",
+        "file": "04-related-stories-section.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 155271
+  },
+  {
+    "path": "/customer-stories/agency-spend-under-control",
+    "id": "customer-stories-agency-spend-under-control",
+    "title": "How Apex Digital gained control of project spend. - Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero Section",
+        "file": "02-hero-section.html"
+      },
+      {
+        "name": "Overview",
+        "file": "03-overview.html"
+      },
+      {
+        "name": "Related stories Section",
+        "file": "04-related-stories-section.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 155271
+  },
+  {
+    "path": "/customer-stories/how-brightpath-streamlined-approvals-compliance",
+    "id": "customer-stories-how-brightpath-streamlined-approvals-compliance",
+    "title": "How BrightPath streamlined approvals & compliance - Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero Section",
+        "file": "02-hero-section.html"
+      },
+      {
+        "name": "Overview",
+        "file": "03-overview.html"
+      },
+      {
+        "name": "Related stories Section",
+        "file": "04-related-stories-section.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 155271
+  },
+  {
+    "path": "/customer-stories/how-fuse-helped-skyline-labs-close-in-11-hrs",
+    "id": "customer-stories-how-fuse-helped-skyline-labs-close-in-11-hrs",
+    "title": "How Fuse helped Skyline Labs close in 11 hrs - Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "Header-spacer",
+        "file": "01-header-spacer.html"
+      },
+      {
+        "name": "Hero Section",
+        "file": "02-hero-section.html"
+      },
+      {
+        "name": "Overview",
+        "file": "03-overview.html"
+      },
+      {
+        "name": "Related stories Section",
+        "file": "04-related-stories-section.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 155271
+  },
+  {
+    "path": "/404",
+    "id": "404",
+    "title": "Fuse — Financial Operating System for Modern Teams",
+    "description": "Fuse brings cards, expenses, budgets, and accounting into one real-time dashboard. Trusted by 25,000+ companies. Get started free — no credit card required.",
+    "sections": [
+      {
+        "name": "404",
+        "file": "01-404.html"
+      }
+    ],
+    "appearLayers": 0,
+    "cssBytes": 102523
+  }
+]

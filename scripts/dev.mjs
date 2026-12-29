@@ -1,0 +1,13 @@
+import http from 'node:http';import fs from 'node:fs';import path from 'node:path';
+import {root,src,matchRoute,render,routes} from './render.mjs';
+const port=Number(process.env.PORT||5173), distMode=process.argv.includes('--dist');
+const types={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.woff2':'font/woff2','.woff':'font/woff','.png':'image/png','.jpeg':'image/jpeg','.jpg':'image/jpeg','.webp':'image/webp','.avif':'image/avif','.svg':'image/svg+xml','.gif':'image/gif','.ico':'image/x-icon','.mp4':'video/mp4','.webm':'video/webm'};
+function send(res,status,body,type='text/html; charset=utf-8'){res.writeHead(status,{'Content-Type':type,'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'});res.end(body)}
+function file(res,requested,base){const location=path.resolve(base,'.'+requested);if(!location.startsWith(path.resolve(base)+path.sep))return false;try{const s=fs.statSync(location);if(!s.isFile())return false;res.writeHead(200,{'Content-Type':types[path.extname(location).toLowerCase()]||'application/octet-stream','Content-Length':s.size,'Cache-Control':'no-store'});fs.createReadStream(location).pipe(res);return true}catch{return false}}
+const server=http.createServer((req,res)=>{try{let p=decodeURIComponent(new URL(req.url,'http://localhost').pathname);if(req.method!=='GET'&&req.method!=='HEAD')return send(res,405,'Method not allowed','text/plain');
+ if(distMode){const base=path.join(root,'dist');if(p==='/'&&file(res,'/index.html',base))return;if(file(res,p,base)||file(res,p.replace(/\/$/,'')+'/index.html',base))return;return send(res,404,fs.existsSync(path.join(base,'404.html'))?fs.readFileSync(path.join(base,'404.html')):'Not found')}
+ if(p.startsWith('/assets/')||p.startsWith('/vendor/')){if(file(res,p,path.join(root,'public')))return;return send(res,404,'Asset not found','text/plain')}
+ if(p.startsWith('/styles/')||p.startsWith('/motion/')||p.startsWith('/js/')){if(file(res,p,src))return;return send(res,404,'Source not found','text/plain')}
+ const route=matchRoute(p);if(route)return send(res,route.path==='/404'?404:200,render(route));const missing=routes().find(r=>r.path==='/404');return send(res,404,missing?render(missing):'Not found');
+ }catch(e){console.error(e);send(res,500,'Local preview error','text/plain')}});
+server.listen(port,'127.0.0.1',()=>console.log('Shift Orbits preview: http://localhost:'+port+'  ('+(distMode?'dist':'editable source')+')'));

@@ -1,0 +1,17 @@
+{
+  "name": "shift-orbits",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shift Orbits \u2014 ShiftR8 landing page",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "start": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/dev.mjs --dist",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

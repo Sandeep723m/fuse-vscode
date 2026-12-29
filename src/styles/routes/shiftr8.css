@@ -1,0 +1,147 @@
+.cmp{border-collapse:separate;border-spacing:0;overflow:clip}
+@media (max-width:640px){.cmp{min-width:0!important;table-layout:fixed;font-size:14px!important}.cmp th,.cmp td{padding:12px 8px!important;font-size:inherit!important}
+.pk{min-width:590px!important;font-size:14px!important}.pk th:first-child{position:sticky;left:0;z-index:1;background:#fff;border-right:1px solid var(--line)}.pk thead th:first-child{width:21%!important}
+.swipe{display:block!important}.bill{min-height:0!important}}
+.cmp tbody tr:last-child th,.cmp tbody tr:last-child td{border-bottom:0}
+[hidden]{display:none!important}
+
+.hero {background:var(--soft); text-align:center; padding:clamp(42px,4.4vw,76px) 0 32px; overflow:clip; position:relative; isolation:isolate}
+.intro {width:92%; margin:auto}
+.product {display:inline-flex; align-items:center; gap:9px; font-size:16px; font-weight:600; margin-bottom:18px}
+h1 span {position:relative; white-space:nowrap}
+h1 svg {position:absolute; left:0; width:100%; bottom:-5px; height:16px; fill:var(--lime); z-index:-1}
+.intro p {max-width:680px; margin:22px auto 28px; font-size:var(--lead); color:var(--body); letter-spacing:-.02em; text-wrap:balance}
+.actions {display:flex; flex-wrap:wrap; gap:14px; justify-content:center}
+.hero>small {display:block; margin:24px auto 0; width:90%; color:var(--body); font-size:14px}
+.frame {
+  position:relative; width:min(88%,1120px); margin:54px auto 0; padding:10px;
+  border-radius:28px; border:1px solid #1c3f3a20; background:#dde7dfaa;
+  box-shadow:0 25px 50px -35px #1c3f3a4a;
+}
+.board {display:grid; grid-template-columns:18% 1fr; text-align:left; background:white; border-radius:19px; overflow:hidden; font-size:14px}
+aside {background:var(--ink); padding:26px 16px; color:white}
+aside strong,aside a {display:flex; align-items:center; gap:12px; padding:11px 14px}
+aside strong {font-size:24px; letter-spacing:-.04em; padding:0 10px 28px}
+aside a {border-radius:10px; margin-bottom:5px}
+aside a:hover,aside a:first-of-type {background:var(--lime); color:var(--ink); font-weight:600}
+.workspace {padding:24px 28px; min-width:0}
+.toolbar {display:flex; align-items:center; gap:14px; margin-bottom:22px}
+.toolbar h2 {font-size:25px; margin-right:auto; font-weight:600}
+.toolbar span {color:var(--body); font-size:13px}
+.toolbar b,.company {background:var(--mint); display:grid; place-content:center; border-radius:50%; width:36px; height:36px}
+.stats,#queue {display:grid; gap:14px; grid-template-columns:repeat(3,1fr)}
+.metric,.panel {padding:18px; border-radius:14px; border:1px solid #1c3f3a25}
+.metric {position:relative; font-weight:500; color:var(--body)}
+.metric>svg:first-child {vertical-align:middle; color:var(--ink); margin-right:8px}
+.metric div {font-size:32px; font-weight:600; line-height:1.2; letter-spacing:-.03em; color:var(--ink); margin-top:12px}
+.metric small,#pending {background:var(--tint); font-size:12px; padding:3px 7px; letter-spacing:0; vertical-align:middle; border-radius:50px; color:var(--ink)}
+.spark {width:36%; position:absolute; bottom:16px; right:16px; color:#228672}
+.metric:nth-child(2) .spark {color:#90ab30}
+.metric:last-child .spark {color:#dc8c57}
+#queue {margin-top:16px; grid-template-columns: .94fr 1.06fr}
+.panel h3 {font-size:18px; font-weight:600; margin-bottom:16px}
+[data-list=signals] button {border:1px solid transparent; border-top-color:#1c3f3a16; padding:17px 10px; background:white; width:100%; display:flex; gap:12px; align-items:center; text-align:left}
+[data-list=signals] button:hover,[data-list=signals] button[aria-pressed=true] {background:var(--tint); border-color:#8ea995; border-radius:10px}
+[data-list=signals] b {margin-left:auto}
+.company {flex:none; border-radius:10px; background:#28655e; color:white; font-size:20px; font-weight:600}
+.c1 {background:#a16239}.c2 {background:#53728f}.c3 {background:#666936}
+.panel small {display:block; color:var(--body); font-size:13px}
+.details>strong {font-size:20px}
+.details .button {font-size:14px; min-height:40px; padding:8px 20px; margin:12px 0 6px}
+.details p {margin:12px 0 0}
+.why {background:var(--tint); padding:12px; border-radius:10px; margin-top:12px}
+.gauge {float:right; display:grid; place-content:center; text-align:center; border-radius:50%; width:76px; height:76px; font-size:11px; background:radial-gradient(closest-side,white 83%,transparent 85%),conic-gradient(#779223 var(--score),var(--tint) 0)}
+.gauge strong {font-size:23px; line-height:1}
+.team {width:100%; height:auto; aspect-ratio:2.45; object-fit:cover; object-position:center 40%; border-radius:var(--radius); margin-top:24px}
+#signals ul li,#pricing a,#trial button {border-radius:var(--pill)!important}
+#pricing a[data-a=pickGrowth],#trial button {background:var(--lime)!important; color:var(--ink)!important}
+#pricing a:hover,#trial button:hover,main button:hover {transform:translateY(-2px)}
+#surveys {background:var(--soft)}
+@media(max-width:1024px) {
+  .frame {width:94%}
+  .board {display:block}
+  aside {display:none}
+  .workspace {padding:20px}
+}
+@media(max-width:767px) {
+  h1 br {display:none}
+  .intro p {max-width:480px}
+  .frame {margin-top:36px; padding:5px; border-radius:22px}
+  .toolbar span,.metric>svg:first-child,.metric small {display:none}
+  .workspace {padding:18px 12px}
+  .toolbar h2 {font-size:22px}
+  .toolbar {margin-bottom:14px}
+  .stats {gap:6px}
+  .metric {font-size:13px; padding:10px; line-height:1.2}
+  .metric div {font-size:22px}
+  .spark {position:static; display:block; width:100%; height:34px; margin-top:5px}
+  #queue {grid-template-columns:1fr}
+  .panel {padding:14px}
+  [data-list=signals] button {padding:10px 6px}
+  .actions {gap:10px}
+  .team {aspect-ratio:1.5}
+}
+@media(max-width:480px) {
+  .actions {flex-direction:column; align-items:center}
+  .actions a {min-width:230px}
+}
+#start .team {aspect-ratio:1.65}
+.demo {flex:1.2 1 440px}
+#surveys .demo {background:var(--white)}
+.cmp tbody :is(th,td) {padding:18px 20px; border-bottom:1px solid var(--line)}
+.cmp:not(.pk) tbody td:nth-child(2) {color:var(--body)}
+.cmp:not(.pk) tbody td:last-child {background:var(--soft); font-weight:500}
+.pk tbody th {font-weight:500; padding:15px 20px}
+.pk tbody td {padding:15px 14px; text-align:center}
+.pk tbody td:is(:nth-child(2),:nth-child(5)) {background:var(--tint)}
+.pk tbody td:nth-child(5) {font-weight:600}
+.cmp tbody tr:last-child :is(th,td) {border-bottom:none}
+@media(max-width:640px) {.cmp {overflow-wrap:anywhere}}
+@media (min-width:768px) and (max-width:1150px) {
+  .spark {width:29%; right:10px}
+  .metric {padding:14px}
+}
+@media(max-width:380px) {
+  .metric {padding:8px 5px; overflow-wrap:anywhere}
+  .details>strong {display:block; clear:both}
+}
+
+.privacy-features {
+  flex:1.4 1 460px;
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:32px;
+}
+.privacy-feature {
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:28px;
+}
+.privacy-feature svg {
+  width:36px;
+  height:36px;
+  fill:none;
+  stroke:var(--lime);
+  stroke-width:1.6;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.privacy-feature h3 {margin-bottom:6px; font-size:20px}
+.privacy-feature p {margin:0; color:var(--inverse)}
+@media(max-width:660px) {
+  .privacy-features {grid-template-columns:1fr}
+  .privacy-feature {gap:16px}
+}
+
+.growth-heading {display:flex; align-items:center; flex-wrap:wrap; gap:6px 8px}
+.growth-heading h3 {font-size:24px; line-height:1.15}
+.growth-heading span {
+  padding:4px 8px;
+  border-radius:var(--pill);
+  background:var(--lime);
+  color:var(--ink);
+  font-size:11px;
+  font-weight:600;
+  line-height:1.1;
+}

@@ -1,0 +1,8 @@
+import fs from 'node:fs';import path from 'node:path';import {root,src,routes,render} from './render.mjs';
+const list=routes(),known=new Set([...list.map(r=>r.path)]);let total=0;let errors=[];let warnings=[];
+const checkedAssets=new Set();
+function assets(text,context){for(const m of text.matchAll(/\/assets\/(?:images|fonts)\/[^\s"'<>),;]+/g)){let p=m[0].split('#')[0].split('?')[0];p=decodeURIComponent(p.replace(/&quot;.*$/,''));if(checkedAssets.has(p))continue;checkedAssets.add(p);if(!fs.existsSync(path.join(root,'public',p)))errors.push('Missing asset '+p+' in '+context)}}
+for(const r of list){const html=render(r);total++;if(/https?:\/\/(?:[^\s/]*\.)?framer\.(?:com|website)|https?:\/\/framerusercontent\.com/i.test(html))errors.push('Hosted platform URL in '+r.path);if(/id="(?:__framer-badge-container|__fuse-badge-container)"/.test(html))errors.push('Badge in '+r.path);if(/<!--\s*include:/.test(html))errors.push('Unresolved include in '+r.path);assets(html,r.path); const css=fs.readFileSync(path.join(src,'styles','routes',r.id+'.css'),'utf8');assets(css,r.path+' css');for(const m of html.matchAll(/\bhref="(\/[^"#?]*)(?:[?#][^"]*)?"/g)){let h=m[1].replace(/\/$/,'')||'/';if(!h.startsWith('/assets/')&&!h.startsWith('/styles/')&&!known.has(h))warnings.push('Unmapped link '+h+' from '+r.path)}}
+assets(fs.readFileSync(path.join(src,'styles/shift-orbits.css'),'utf8'),'theme');
+if (!fs.existsSync(path.join(src,'js/shiftr8.js'))) errors.push('Missing ShiftR8 script');
+console.log(JSON.stringify({routesRendered:total,uniqueAssetPathsChecked:checkedAssets.size,errors:[...new Set(errors)],warnings:[...new Set(warnings)]},null,2));if(errors.length)process.exit(1);

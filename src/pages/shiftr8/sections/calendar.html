@@ -1,0 +1,29 @@
+<section id="calendar" style="padding: clamp(28px, 4vw, 60px) var(--gutter)">
+<div class="wrap split">
+<div style="flex: 1 1 380px; min-width: 0">
+<h2 style="margin: 0 0 16px; ">A booking calendar, already inside</h2>
+<p style="margin: 0 0 18px; max-width: 500px">Share your booking page and let buyers choose a time. No separate booking application to buy, connect or keep in sync.</p>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; max-width: 500px"><li>Shows only the times your team is free</li><li>One-to-one, group and round-robin meetings</li><li>Creates the contact and moves the deal by itself</li></ul>
+</div>
+<div class="card demo">
+<div data-if="notBooked">
+<h3 style="margin: 0; font-size: 23px; line-height: 1.2">Post go-live review</h3>
+<p style="margin: 4px 0 18px; color: var(--body); font-size: 16px">30 minutes, video call, January 2027</p>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px" data-list="days"></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 8px; margin-top: 14px" data-list="slots"></div>
+<p style="margin: 16px 0 0; font-size: 15px; color: var(--body)">Choose a time to see what the CRM does next.</p>
+</div>
+<div data-if="booked">
+<h3 style="margin: 0; font-size: 23px; line-height: 1.2">Booked for <span data-t="slotText"></span></h3>
+<p style="margin: 6px 0 14px; color: var(--body); font-size: 16px">What ShiftR8 did in the same moment:</p>
+<ul style="margin: 0; padding: 0; list-style: none; background: var(--white); border-radius: 12px">
+<li style="padding: 13px 18px; border-bottom: 1px solid var(--line)">Added the call to the account owner's calendar</li>
+<li style="padding: 13px 18px; border-bottom: 1px solid var(--line)">Matched Erik Nyström to the existing lead</li>
+<li style="padding: 13px 18px; border-bottom: 1px solid var(--line)">Moved Fjordline Freight to <strong>Meeting</strong></li>
+<li style="padding: 13px 18px">Sent the pre-call questionnaire</li>
+</ul>
+<button type="button" data-a="rebook" style="margin-top: 16px; background: transparent; border: 1.5px solid var(--ink); color: var(--ink); border-radius: 10px; min-height: 46px; padding: 0 18px; font-weight: 600">Pick another time</button>
+</div>
+</div>
+</div>
+</section>

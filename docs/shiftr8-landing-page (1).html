@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShiftR8 CRM: AI sales CRM with a 14-day free trial</title>
+<meta name="description" content="ShiftR8 finds buying signals from public sources and runs each deal through booking, questionnaires, approvals and close. Free for 14 days.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+html{scroll-padding-top:24px}
+body{margin:0;background:#fff}
+*{box-sizing:border-box}
+a{color:#4632DB}a:hover{color:#2F1FA8}
+button{font:inherit;cursor:pointer}
+input,select{font:inherit}
+h1,h2,h3{font-family:'Inter Tight',Inter,system-ui,sans-serif;text-wrap:balance}
+:focus-visible{outline:3px solid #25B496;outline-offset:3px}
+.cmp{border-collapse:separate;border-spacing:0;overflow:clip}
+@media (max-width:640px){.cmp{min-width:0!important;table-layout:fixed;font-size:14px!important}.cmp th,.cmp td{padding:12px 8px!important;font-size:inherit!important}
+.pk{min-width:590px!important;font-size:14px!important}.pk th:first-child{position:sticky;left:0;z-index:1;background:#fff;border-right:1px solid #DCDDE8}.pk thead th:first-child{width:21%!important}
+.swipe{display:block!important}.bill{min-height:0!important}}
+.cmp tbody tr:last-child th,.cmp tbody tr:last-child td{border-bottom:0}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.55; color: #0F1222; background: #ffffff; overflow-x: clip">
+
+<header style="background: #5B47F5; color: #ffffff; padding: 0 max(5vw, 16px)">
+<div style="max-width: 1240px; margin: 0 auto; padding: 18px 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 28px">
+<a href="#top" style="display: flex; align-items: center; gap: 12px; color: #ffffff; text-decoration: none; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: 24px; min-height: 44px">
+<svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="10" fill="#ffffff"></rect><circle cx="18" cy="13.5" r="5" fill="none" stroke="#5B47F5" stroke-width="3.6"></circle><circle cx="18" cy="24.5" r="6" fill="none" stroke="#5B47F5" stroke-width="3.6"></circle><circle cx="29.5" cy="9" r="3" fill="#25B496"></circle></svg>
+<span>ShiftR8</span></a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 0 26px; font-size: 16px">
+<a href="#signals" style="color: #ffffff; text-decoration: none; padding: 10px 0">Signals</a>
+<a href="#calendar" style="color: #ffffff; text-decoration: none; padding: 10px 0">Calendar</a>
+<a href="#surveys" style="color: #ffffff; text-decoration: none; padding: 10px 0">Surveys</a>
+<a href="#approvals" style="color: #ffffff; text-decoration: none; padding: 10px 0">Approvals</a>
+<a href="#pricing" style="color: #ffffff; text-decoration: none; padding: 10px 0">Pricing</a>
+<a href="#start" style="color: #0F1222; background: #ffffff; text-decoration: none; padding: 10px 18px; border-radius: 10px; font-weight: 600">Start free trial</a>
+</nav>
+</div>
+</header>
+
+<section id="top" style="background: #5B47F5; color: #ffffff; padding: clamp(28px, 4vw, 60px) max(5vw, 16px) 0">
+<div style="max-width: 1240px; margin: 0 auto">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 60px">
+<h1 style="margin: 0; flex: 999 1 min(100%, 540px); max-width: 720px; font-size: clamp(38px, 5.2vw, 68px); line-height: 1.02; letter-spacing: -0.02em; font-weight: 700">This is not just another CRM.<br>It finds the deal first.</h1>
+<div style="flex: 1 1 400px; max-width: 460px">
+<p style="margin: 0 0 22px; font-size: 18px">ShiftR8 picks up go-lives, promotions and other buying signals from public sources, then takes each deal through booking, qualification, approval and close. AI works inside every record.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#start" style="background: #ffffff; color: #0F1222; text-decoration: none; font-weight: 600; padding: 13px 22px; border-radius: 10px">Start 14-day free trial</a>
+<a href="#pricing" style="color: #ffffff; border: 1.5px solid #ffffff; text-decoration: none; font-weight: 600; padding: 12px 22px; border-radius: 10px">See packages</a>
+</div>
+</div>
+</div>
+
+<div style="margin-top: clamp(32px, 4vw, 56px); background: #ffffff; color: #0F1222; border-radius: 18px 18px 0 0; overflow: hidden; display: flex; flex-wrap: wrap">
+<div style="flex: 1 1 380px; min-width: 0; background: #F1F0FD; padding: clamp(18px, 2.4vw, 30px)">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 14px"><h2 style="margin: 0; font-size: 21px; line-height: 1.2">Signals found today</h2><span style="font-size: 14px; color: #565B70">Pick one</span></div>
+<div style="display: flex; flex-direction: column; gap: 10px" data-list="signals"></div>
+</div>
+<div style="flex: 1.5 1 440px; min-width: 0; padding: clamp(18px, 2.4vw, 30px); display: flex; flex-direction: column; gap: 18px" aria-live="polite">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 14px">
+<div style="flex: 1 1 240px"><div style="font-size: 15px; color: #565B70">Lead drafted by ShiftR8</div><div style="font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: 30px; line-height: 1.12; margin-top: 4px"><span data-t="cur.co"></span></div><div style="color: #565B70; margin-top: 4px"><span data-t="cur.meta"></span></div></div>
+<div style="background: #0F1222; color: #ffffff; border-radius: 14px; padding: 10px 18px; text-align: center"><div style="font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: 38px; line-height: 1.05"><span data-t="cur.score"></span></div><div style="font-size: 14px">fit score</div></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 16px 28px; border-top: 1px solid #DCDDE8; padding-top: 18px">
+<div><div style="font-size: 14px; color: #565B70">Person to contact</div><div style="font-weight: 600"><span data-t="cur.person"></span></div><div style="font-size: 16px"><span data-t="cur.title"></span></div></div>
+<div><div style="font-size: 14px; color: #565B70">Where it came from</div><div style="font-weight: 600"><span data-t="cur.source"></span></div><div style="font-size: 16px">Link and date saved on the record</div></div>
+</div>
+<div style="background: #E3F6F1; border-radius: 12px; padding: 14px 18px"><div style="font-size: 14px; color: #0B5F4D; font-weight: 600">Why it scored <span data-t="cur.score"></span></div><div><span data-t="cur.why"></span></div></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-top: auto">
+<button type="button" data-a="accept" style="color: #ffffff; border: 0; border-radius: 10px; padding: 13px 22px; font-weight: 600; min-height: 48px" data-css="background:acceptBg"><span data-t="acceptLabel"></span></button>
+<span style="font-size: 16px; color: #565B70; flex: 1 1 200px"><span data-t="acceptNote"></span></span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background: #0F1222; color: #ffffff; padding: 16px max(5vw, 16px)"><p style="max-width: 1240px; margin: 0 auto; font-size: 15px">Try it: the panels on this page work. Companies, people and scores are samples.</p></section>
+
+<section style="padding: clamp(56px, 7vw, 104px) max(5vw, 16px)">
+<div style="max-width: 1240px; margin: 0 auto">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 60px; margin-bottom: 36px">
+<h2 style="margin: 0; flex: 1 1 460px; max-width: 660px; font-size: clamp(30px, 3.6vw, 46px); line-height: 1.07; letter-spacing: -0.015em">Most CRMs wait for you to fill them in</h2>
+<p style="margin: 0; flex: 1 1 320px; max-width: 460px">So teams add a data tool, a booking app and a form builder, then copy details between them. ShiftR8 does those jobs in one product, on one record.</p>
+</div>
+<div style="overflow-x: auto">
+<table class="cmp" style="width: 100%; min-width: 600px; text-align: left; border-radius: 16px; border: 1px solid #DCDDE8">
+<thead><tr>
+<th scope="col" style="width: 24%; padding: 16px 20px; font-size: 16px; font-weight: 600; border-bottom: 1px solid #DCDDE8">The job</th>
+<th scope="col" style="width: 36%; padding: 16px 20px; font-size: 16px; font-weight: 600; color: #565B70; border-bottom: 1px solid #DCDDE8">The usual CRM setup</th>
+<th scope="col" style="width: 40%; padding: 16px 20px; font-size: 16px; font-weight: 600; background: #5B47F5; color: #ffffff; border-bottom: 1px solid #5B47F5">With ShiftR8</th>
+</tr></thead>
+<tbody>
+<tr><th scope="row" style="padding: 18px 20px; font-weight: 600; border-bottom: 1px solid #DCDDE8">Find accounts</th><td style="padding: 18px 20px; color: #565B70; border-bottom: 1px solid #DCDDE8">Bought lists and manual research</td><td style="padding: 18px 20px; background: #F1F0FD; font-weight: 500; border-bottom: 1px solid #D5D1FB">Mined automatically from public signals</td></tr>
+<tr><th scope="row" style="padding: 18px 20px; font-weight: 600; border-bottom: 1px solid #DCDDE8">Book meetings</th><td style="padding: 18px 20px; color: #565B70; border-bottom: 1px solid #DCDDE8">A separate booking application</td><td style="padding: 18px 20px; background: #F1F0FD; font-weight: 500; border-bottom: 1px solid #D5D1FB">Booking calendar built in</td></tr>
+<tr><th scope="row" style="padding: 18px 20px; font-weight: 600; border-bottom: 1px solid #DCDDE8">Qualify buyers</th><td style="padding: 18px 20px; color: #565B70; border-bottom: 1px solid #DCDDE8">A form tool, with answers copied by hand</td><td style="padding: 18px 20px; background: #F1F0FD; font-weight: 500; border-bottom: 1px solid #D5D1FB">Questionnaires that write to the deal</td></tr>
+<tr><th scope="row" style="padding: 18px 20px; font-weight: 600; border-bottom: 1px solid #DCDDE8">Get sign-off</th><td style="padding: 18px 20px; color: #565B70; border-bottom: 1px solid #DCDDE8">Email and chat threads</td><td style="padding: 18px 20px; background: #F1F0FD; font-weight: 500; border-bottom: 1px solid #D5D1FB">Approval workflow on the deal itself</td></tr>
+<tr><th scope="row" style="padding: 18px 20px; font-weight: 600; border-bottom: 1px solid #DCDDE8">Track the pipeline</th><td style="padding: 18px 20px; color: #565B70; border-bottom: 1px solid #DCDDE8">Exports from each tool</td><td style="padding: 18px 20px; background: #F1F0FD; font-weight: 500; border-bottom: 1px solid #D5D1FB">One pipeline, first signal to close</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section id="signals" style="background: #F1F0FD; padding: clamp(56px, 7vw, 104px) max(5vw, 16px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 44px 72px; align-items: flex-start">
+<div style="flex: 1 1 400px; min-width: 0">
+<h2 style="margin: 0 0 18px; font-size: clamp(30px, 3.6vw, 46px); line-height: 1.07; letter-spacing: -0.015em">Data mining that runs on its own</h2>
+<p style="margin: 0 0 28px; max-width: 520px">Tell ShiftR8 who you sell to. It watches publicly available information for events that usually come before a purchase, and brings you the company, the person and the reason to call.</p>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px">
+<li style="background: #5B47F5; color: #ffffff; font-weight: 600; border-radius: 10px; padding: 10px 16px">New go-live</li>
+<li style="background: #5B47F5; color: #ffffff; font-weight: 600; border-radius: 10px; padding: 10px 16px">Promotion</li>
+<li style="background: #ffffff; font-weight: 500; border-radius: 10px; padding: 10px 16px">Leadership change</li>
+<li style="background: #ffffff; font-weight: 500; border-radius: 10px; padding: 10px 16px">Key role being hired</li>
+<li style="background: #ffffff; font-weight: 500; border-radius: 10px; padding: 10px 16px">System migration</li>
+</ul>
+</div>
+<ol style="flex: 1.15 1 440px; min-width: 0; list-style: none; margin: 0; padding: 0; background: #ffffff; border-radius: 18px">
+<li style="display: flex; gap: 20px; padding: 24px 26px; border-bottom: 1px solid #DCDDE8"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#5B47F5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="11" cy="11" r="7"></circle><path d="m21 21-4.3-4.3"></path></svg><div><h3 style="margin: 0 0 4px; font-size: 21px; line-height: 1.25">Watch</h3><p style="margin: 0">Press releases, company news, careers pages and other public sources, on the schedule you set.</p></div></li>
+<li style="display: flex; gap: 20px; padding: 24px 26px; border-bottom: 1px solid #DCDDE8"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#5B47F5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M12 5v14M5 12h14"></path><circle cx="12" cy="12" r="10"></circle></svg><div><h3 style="margin: 0 0 4px; font-size: 21px; line-height: 1.25">Enrich</h3><p style="margin: 0">Fills in company, role and contact details. Every field keeps its source and a confidence level.</p></div></li>
+<li style="display: flex; gap: 20px; padding: 24px 26px; border-bottom: 1px solid #DCDDE8"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#5B47F5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><path d="M3 3v18h18M7 16v-4M12 16V8M17 16v-7"></path></svg><div><h3 style="margin: 0 0 4px; font-size: 21px; line-height: 1.25">Score</h3><p style="margin: 0">Rates each match against your ideal customer and says why, in one line you can check.</p></div></li>
+<li style="display: flex; gap: 20px; padding: 24px 26px"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#5B47F5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="10"></circle><path d="m8.5 12 2.5 2.5 4.5-5"></path></svg><div><h3 style="margin: 0 0 4px; font-size: 21px; line-height: 1.25">You decide</h3><p style="margin: 0">Matches wait in a review queue. Nothing enters your CRM until someone accepts it.</p></div></li>
+</ol>
+</div>
+</section>
+
+<section id="deal" style="padding: clamp(56px, 7vw, 104px) max(5vw, 16px) clamp(28px, 3vw, 44px)">
+<div style="max-width: 1240px; margin: 0 auto">
+<h2 style="margin: 0 0 14px; max-width: 720px; font-size: clamp(30px, 3.6vw, 46px); line-height: 1.07; letter-spacing: -0.015em">One deal, from first signal to signed</h2>
+<p style="margin: 0 0 34px; max-width: 620px">Fjordline Freight has just gone live on a new ERP. Here is how that one line of news becomes an order, without leaving ShiftR8.</p>
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 6px">
+<li style="background: #E4E0FE; padding: 20px; border-radius: 14px"><h3 style="margin: 0 0 6px; font-size: 20px">Signal</h3><p style="margin: 0; font-size: 16px; line-height: 1.45">Go-live found in a press release</p></li>
+<li style="background: #CFC8FD; padding: 20px; border-radius: 14px"><h3 style="margin: 0 0 6px; font-size: 20px">Meeting</h3><p style="margin: 0; font-size: 16px; line-height: 1.45">Buyer picks a slot on your booking page</p></li>
+<li style="background: #B3A8FB; padding: 20px; border-radius: 14px"><h3 style="margin: 0 0 6px; font-size: 20px">Qualified</h3><p style="margin: 0; font-size: 16px; line-height: 1.45">Questionnaire answers score the deal</p></li>
+<li style="background: #5B47F5; color: #ffffff; padding: 20px; border-radius: 14px"><h3 style="margin: 0 0 6px; font-size: 20px">Approved</h3><p style="margin: 0; font-size: 16px; line-height: 1.45">Discount signed off by the right people</p></li>
+<li style="background: #0F1222; color: #ffffff; padding: 20px; border-radius: 14px"><h3 style="margin: 0 0 6px; font-size: 20px">Won</h3><p style="margin: 0; font-size: 16px; line-height: 1.45">Full history stays on one record</p></li>
+</ol>
+</div>
+</section>
+
+<section id="calendar" style="padding: clamp(28px, 4vw, 60px) max(5vw, 16px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 36px 72px; align-items: center">
+<div style="flex: 1 1 380px; min-width: 0">
+<h2 style="margin: 0 0 16px; font-size: clamp(28px, 3vw, 38px); line-height: 1.1; letter-spacing: -0.01em">A booking calendar, already inside</h2>
+<p style="margin: 0 0 18px; max-width: 500px">Share your booking page and let buyers choose a time. No separate booking application to buy, connect or keep in sync.</p>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; max-width: 500px"><li>Shows only the times your team is free</li><li>One-to-one, group and round-robin meetings</li><li>Creates the contact and moves the deal by itself</li></ul>
+</div>
+<div style="flex: 1.2 1 440px; min-width: 0; background: #F1F0FD; border-radius: 18px; padding: clamp(18px, 2.6vw, 34px)">
+<div data-if="notBooked">
+<h3 style="margin: 0; font-size: 23px; line-height: 1.2">Post go-live review</h3>
+<p style="margin: 4px 0 18px; color: #565B70; font-size: 16px">30 minutes, video call, January 2027</p>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px" data-list="days"></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 8px; margin-top: 14px" data-list="slots"></div>
+<p style="margin: 16px 0 0; font-size: 15px; color: #565B70">Choose a time to see what the CRM does next.</p>
+</div>
+<div data-if="booked">
+<h3 style="margin: 0; font-size: 23px; line-height: 1.2">Booked for <span data-t="slotText"></span></h3>
+<p style="margin: 6px 0 14px; color: #565B70; font-size: 16px">What ShiftR8 did in the same moment:</p>
+<ul style="margin: 0; padding: 0; list-style: none; background: #ffffff; border-radius: 12px">
+<li style="padding: 13px 18px; border-bottom: 1px solid #DCDDE8">Added the call to the account owner's calendar</li>
+<li style="padding: 13px 18px; border-bottom: 1px solid #DCDDE8">Matched Erik Nyström to the existing lead</li>
+<li style="padding: 13px 18px; border-bottom: 1px solid #DCDDE8">Moved Fjordline Freight to <strong>Meeting</strong></li>
+<li style="padding: 13px 18px">Sent the pre-call questionnaire</li>
+</ul>
+<button type="button" data-a="rebook" style="margin-top: 16px; background: transparent; border: 1.5px solid #0F1222; color: #0F1222; border-radius: 10px; min-height: 46px; padding: 0 18px; font-weight: 600">Pick another time</button>
+</div>
+</div>
+</div>
+</section>
+
+<section id="surveys" style="padding: clamp(28px, 4vw, 60px) max(5vw, 16px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap-reverse; gap: 36px 72px; align-items: center">
+<div style="flex: 1.2 1 440px; min-width: 0; background: #E3F6F1; border-radius: 18px; padding: clamp(18px, 2.6vw, 34px)">
+<div data-list="questions"></div>
+<div aria-live="polite" style="background: #0F1222; color: #ffffff; border-radius: 14px; padding: 18px 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px"><div style="font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: 42px; line-height: 1"><span data-t="qScore"></span></div><div style="flex: 1 1 200px"><div style="font-weight: 600"><span data-t="qStage"></span></div><div style="font-size: 16px; color: #D3D5E2"><span data-t="qNext"></span></div></div></div>
+</div>
+<div style="flex: 1 1 380px; min-width: 0">
+<h2 style="margin: 0 0 16px; font-size: clamp(28px, 3vw, 38px); line-height: 1.1; letter-spacing: -0.01em">Questionnaires that qualify the deal</h2>
+<p style="margin: 0 0 18px; max-width: 500px">Build a questionnaire or survey in ShiftR8 and send it before the call, after a demo or once the project is live. Change an answer here and watch the score move.</p>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; max-width: 500px"><li>Each answer maps to a field on the deal</li><li>Rules send strong leads to the right person</li><li>No export, no copy and paste</li></ul>
+</div>
+</div>
+</section>
+
+<section id="approvals" style="padding: clamp(28px, 4vw, 60px) max(5vw, 16px) clamp(60px, 7vw, 110px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 36px 72px; align-items: center">
+<div style="flex: 1 1 380px; min-width: 0">
+<h2 style="margin: 0 0 16px; font-size: clamp(28px, 3vw, 38px); line-height: 1.1; letter-spacing: -0.01em">Approvals without the email chase</h2>
+<p style="margin: 0 0 18px; max-width: 500px">Set who must sign off on discounts, terms or proposals. The request goes to the right person with the deal attached, and the quote stays locked until they agree.</p>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; max-width: 500px"><li>Limits by discount, value or deal type</li><li>More than one approver, in order</li><li>Every decision kept on the deal</li></ul>
+</div>
+<div style="flex: 1.2 1 440px; min-width: 0; background: #F1F2F6; border-radius: 18px; padding: clamp(18px, 2.6vw, 34px)">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 8px 20px"><div><h3 style="margin: 0; font-size: 23px; line-height: 1.2">18% discount requested</h3><p style="margin: 4px 0 0; font-size: 16px; color: #565B70">Fjordline Freight. Anything above 15% needs two approvals.</p></div></div>
+<ol aria-live="polite" style="list-style: none; margin: 20px 0; padding: 0; display: flex; flex-direction: column; gap: 8px" data-list="steps"></ol>
+<button type="button" data-a="approve" style="background: #0F1222; color: #ffffff; border: 0; border-radius: 10px; min-height: 48px; padding: 0 22px; font-weight: 600"><span data-t="approveLabel"></span></button>
+</div>
+</div>
+</section>
+
+<section style="background: #0F1222; color: #ffffff; padding: clamp(52px, 6vw, 88px) max(5vw, 16px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px 72px">
+<div style="flex: 1 1 380px"><h2 style="margin: 0 0 14px; font-size: clamp(28px, 3vw, 38px); line-height: 1.1">Public data, handled with care</h2><p style="margin: 0; max-width: 480px; color: #D3D5E2">Automated mining only helps if you can explain where each detail came from. ShiftR8 is designed around GDPR and India's DPDPA.</p></div>
+<div style="flex: 1.4 1 460px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr)); gap: 24px 32px">
+<div><h3 style="margin: 0 0 6px; font-size: 20px">Source on every field</h3><p style="margin: 0; font-size: 16px; color: #D3D5E2">See the page and date behind each value.</p></div>
+<div><h3 style="margin: 0 0 6px; font-size: 20px">Consent tracked</h3><p style="margin: 0; font-size: 16px; color: #D3D5E2">Notices and consent are logged per person.</p></div>
+<div><h3 style="margin: 0 0 6px; font-size: 20px">Opt-outs respected</h3><p style="margin: 0; font-size: 16px; color: #D3D5E2">Suppressed contacts stay out of outreach.</p></div>
+</div>
+</div>
+</section>
+
+<section id="pricing" style="padding: clamp(56px, 7vw, 104px) max(5vw, 16px)">
+<div style="max-width: 1240px; margin: 0 auto">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 22px 60px; margin-bottom: 34px">
+<div style="flex: 1 1 460px; max-width: 700px"><h2 style="margin: 0 0 14px; font-size: clamp(30px, 3.6vw, 46px); line-height: 1.07; letter-spacing: -0.015em">Try everything free for 14 days</h2>
+<p style="margin: 0; max-width: 600px">Try before you buy gives your team the full Growth package. Test signals, booking, surveys and approvals on real deals, then choose what to keep.</p></div>
+<div role="group" aria-label="Billing period" style="display: flex; background: #F1F0FD; border-radius: 12px; padding: 5px"><button type="button" data-a="setYear" data-on="yearOn" style="border: 0; border-radius: 9px; min-height: 44px; padding: 0 18px; font-weight: 600; font-size: 16px; " data-css="background:yearBg color:yearFg">Yearly, save about 20%</button><button type="button" data-a="setMonth" data-on="monthOn" style="border: 0; border-radius: 9px; min-height: 44px; padding: 0 18px; font-weight: 600; font-size: 16px; " data-css="background:monthBg color:monthFg">Monthly</button></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: stretch">
+<div style="background: #E3F6F1; color: #0F1222; border: 1.5px solid #E3F6F1; border-radius: 18px; flex: 1 1 186px; padding: 24px 18px; display: flex; flex-direction: column">
+<h3 style="margin: 0; font-size: 24px; line-height: 1.15">Try before you buy</h3>
+<p style="margin: 6px 0 18px; font-size: 16px; line-height: 1.45; color: #3E4459">The full Growth package for 14 days</p>
+<div style="margin-top: auto; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: 36px; line-height: 1">₹0</div>
+<p class="bill" style="margin: 8px 0 20px; min-height: 88px; font-size: 15px; line-height: 1.45; color: #3E4459">for 14 days<br><strong>No minimum users</strong></p>
+<a href="#start" data-a="pickTrial" style="display: block; text-align: center; background: #0B6B56; color: #ffffff; border: 1.5px solid #0B6B56; border-radius: 10px; padding: 12px 2px; font-size: 16px; font-weight: 600; text-decoration: none">Start free trial</a>
+</div>
+<div style="background: #ffffff; color: #0F1222; border: 1.5px solid #C9CBDA; border-radius: 18px; flex: 1 1 186px; padding: 24px 18px; display: flex; flex-direction: column">
+<h3 style="margin: 0; font-size: 24px; line-height: 1.15">Starter</h3>
+<p style="margin: 6px 0 18px; font-size: 16px; line-height: 1.45; color: #565B70">For a small team leaving spreadsheets</p>
+<div style="margin-top: auto; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: 36px; line-height: 1">₹<span data-t="pStarter"></span></div>
+<p class="bill" style="margin: 8px 0 20px; min-height: 88px; font-size: 15px; line-height: 1.45; color: #565B70">per user a month, <span data-t="billNote"></span><br><strong>Minimum 3 users: ₹<span data-t="mStarter"></span> a month</strong></p>
+<a href="#start" data-a="pickStarter" style="display: block; text-align: center; background: #ffffff; color: #4632DB; border: 1.5px solid #5B47F5; border-radius: 10px; padding: 12px 2px; font-size: 16px; font-weight: 600; text-decoration: none">Choose Starter</a>
+</div>
+<div style="background: #ffffff; color: #0F1222; border: 1.5px solid #C9CBDA; border-radius: 18px; flex: 1 1 186px; padding: 24px 18px; display: flex; flex-direction: column">
+<h3 style="margin: 0; font-size: 24px; line-height: 1.15">Emerging</h3>
+<p style="margin: 6px 0 18px; font-size: 16px; line-height: 1.45; color: #565B70">For teams that need a steady flow of new leads</p>
+<div style="margin-top: auto; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: 36px; line-height: 1">₹<span data-t="pEmerging"></span></div>
+<p class="bill" style="margin: 8px 0 20px; min-height: 88px; font-size: 15px; line-height: 1.45; color: #565B70">per user a month, <span data-t="billNote"></span><br><strong>Minimum 3 users: ₹<span data-t="mEmerging"></span> a month</strong></p>
+<a href="#start" data-a="pickEmerging" style="display: block; text-align: center; background: #ffffff; color: #4632DB; border: 1.5px solid #5B47F5; border-radius: 10px; padding: 12px 2px; font-size: 16px; font-weight: 600; text-decoration: none">Choose Emerging</a>
+</div>
+<div style="background: #5B47F5; color: #ffffff; border: 1.5px solid #5B47F5; border-radius: 18px; flex: 1 1 186px; padding: 24px 18px; display: flex; flex-direction: column"><div style="align-self: flex-start; background: #0F1222; color: #ffffff; border-radius: 8px; padding: 5px 12px; font-size: 15px; font-weight: 600; margin-bottom: 14px">Recommended</div>
+<h3 style="margin: 0; font-size: 24px; line-height: 1.15">Growth</h3>
+<p style="margin: 6px 0 18px; font-size: 16px; line-height: 1.45; color: #ffffff">Everything on this page, approvals included</p>
+<div style="margin-top: auto; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: 36px; line-height: 1">₹<span data-t="pGrowth"></span></div>
+<p class="bill" style="margin: 8px 0 20px; min-height: 88px; font-size: 15px; line-height: 1.45; color: #ffffff">per user a month, <span data-t="billNote"></span><br><strong>Minimum 3 users: ₹<span data-t="mGrowth"></span> a month</strong></p>
+<a href="#start" data-a="pickGrowth" style="display: block; text-align: center; background: #ffffff; color: #0F1222; border: 1.5px solid #ffffff; border-radius: 10px; padding: 12px 2px; font-size: 16px; font-weight: 600; text-decoration: none">Choose Growth</a>
+</div>
+<div style="background: #ffffff; color: #0F1222; border: 1.5px solid #C9CBDA; border-radius: 18px; flex: 1 1 186px; padding: 24px 18px; display: flex; flex-direction: column">
+<h3 style="margin: 0; font-size: 24px; line-height: 1.15">Enterprise</h3>
+<p style="margin: 6px 0 18px; font-size: 16px; line-height: 1.45; color: #565B70">For several teams, regions or business units</p>
+<div style="margin-top: auto; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: 36px; line-height: 1">Custom</div>
+<p class="bill" style="margin: 8px 0 20px; min-height: 88px; font-size: 15px; line-height: 1.45; color: #565B70">priced for your volume<br><strong>Minimum 3 users</strong></p>
+<a href="#start" data-a="pickEnterprise" style="display: block; text-align: center; background: #ffffff; color: #4632DB; border: 1.5px solid #5B47F5; border-radius: 10px; padding: 12px 2px; font-size: 16px; font-weight: 600; text-decoration: none">Talk to us</a>
+</div>
+</div>
+<p style="margin: 18px 0 44px; font-size: 16px; color: #565B70">Prices in Indian rupees. GST is extra. All paid packages start at 3 users.</p>
+<h3 style="margin: 0 0 16px; font-size: 26px; line-height: 1.2">Compare packages</h3>
+<p class="swipe" style="display: none; margin: -8px 0 12px; font-size: 15px; color: #565B70">Swipe the table to see every package.</p>
+<div tabindex="0" role="region" aria-label="Package comparison" style="overflow-x: auto">
+<table class="cmp pk" style="width: 100%; min-width: 900px; text-align: left; font-size: 16px; line-height: 1.4; border-radius: 16px; border: 1px solid #DCDDE8">
+<thead><tr><th scope="col" style="width: 25%; padding: 16px 20px; font-size: 16px; font-weight: 600; border-bottom: 1px solid #DCDDE8">What is included</th><th scope="col" style="width: 15%; padding: 16px 14px; text-align: center; font-size: 17px; font-weight: 600; background: #E3F6F1; border-bottom: 1px solid #DCDDE8">Try before you buy</th><th scope="col" style="width: 15%; padding: 16px 14px; text-align: center; font-size: 17px; font-weight: 600; border-bottom: 1px solid #DCDDE8">Starter</th><th scope="col" style="width: 15%; padding: 16px 14px; text-align: center; font-size: 17px; font-weight: 600; border-bottom: 1px solid #DCDDE8">Emerging</th><th scope="col" style="width: 15%; padding: 16px 14px; text-align: center; font-size: 17px; font-weight: 600; background: #5B47F5; color: #ffffff; border-bottom: 1px solid #5B47F5">Growth</th><th scope="col" style="width: 15%; padding: 16px 14px; text-align: center; font-size: 17px; font-weight: 600; border-bottom: 1px solid #DCDDE8">Enterprise</th></tr></thead>
+<tbody>
+<tr><th scope="row" style="padding: 15px 20px; font-weight: 500; border-bottom: 1px solid #DCDDE8">Price per user a month</th><td style="padding: 15px 14px; text-align: center; background: #E3F6F1; border-bottom: 1px solid #DCDDE8">₹0 for 14 days</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">₹<span data-t="pStarter"></span></td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">₹<span data-t="pEmerging"></span></td><td style="padding: 15px 14px; text-align: center; background: #E4E0FE; font-weight: 600; border-bottom: 1px solid #CFC8FD">₹<span data-t="pGrowth"></span></td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">Custom</td></tr>
+<tr><th scope="row" style="padding: 15px 20px; font-weight: 500; border-bottom: 1px solid #DCDDE8">Minimum users</th><td style="padding: 15px 14px; text-align: center; background: #E3F6F1; border-bottom: 1px solid #DCDDE8">None</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">3</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">3</td><td style="padding: 15px 14px; text-align: center; background: #E4E0FE; font-weight: 600; border-bottom: 1px solid #CFC8FD">3</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">3</td></tr>
+<tr><th scope="row" style="padding: 15px 20px; font-weight: 500; border-bottom: 1px solid #DCDDE8">Lead and deal pipelines</th><td style="padding: 15px 14px; text-align: center; background: #E3F6F1; border-bottom: 1px solid #DCDDE8">Unlimited</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">1</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">3</td><td style="padding: 15px 14px; text-align: center; background: #E4E0FE; font-weight: 600; border-bottom: 1px solid #CFC8FD">Unlimited</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">Unlimited</td></tr>
+<tr><th scope="row" style="padding: 15px 20px; font-weight: 500; border-bottom: 1px solid #DCDDE8">Automated signals a month</th><td style="padding: 15px 14px; text-align: center; background: #E3F6F1; border-bottom: 1px solid #DCDDE8">2,000</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">100</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">500</td><td style="padding: 15px 14px; text-align: center; background: #E4E0FE; font-weight: 600; border-bottom: 1px solid #CFC8FD">2,000</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">Custom</td></tr>
+<tr><th scope="row" style="padding: 15px 20px; font-weight: 500; border-bottom: 1px solid #DCDDE8">Signal types</th><td style="padding: 15px 14px; text-align: center; background: #E3F6F1; border-bottom: 1px solid #DCDDE8">All</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">Go-lives, job moves</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">All</td><td style="padding: 15px 14px; text-align: center; background: #E4E0FE; font-weight: 600; border-bottom: 1px solid #CFC8FD">All</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">All, plus your own</td></tr>
+<tr><th scope="row" style="padding: 15px 20px; font-weight: 500; border-bottom: 1px solid #DCDDE8">AI enrichment with sources</th><td style="padding: 15px 14px; text-align: center; background: #E3F6F1; border-bottom: 1px solid #DCDDE8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B6B56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B6B56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B6B56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></td><td style="padding: 15px 14px; text-align: center; background: #E4E0FE; font-weight: 600; border-bottom: 1px solid #CFC8FD"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B6B56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B6B56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></td></tr>
+<tr><th scope="row" style="padding: 15px 20px; font-weight: 500; border-bottom: 1px solid #DCDDE8">AI fit score with reasons</th><td style="padding: 15px 14px; text-align: center; background: #E3F6F1; border-bottom: 1px solid #DCDDE8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B6B56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6B7085" stroke-width="2" stroke-linecap="round" role="img" aria-label="Not included"><path d="M8 12h8"></path></svg></td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B6B56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></td><td style="padding: 15px 14px; text-align: center; background: #E4E0FE; font-weight: 600; border-bottom: 1px solid #CFC8FD"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B6B56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B6B56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></td></tr>
+<tr><th scope="row" style="padding: 15px 20px; font-weight: 500; border-bottom: 1px solid #DCDDE8">Embedded booking pages</th><td style="padding: 15px 14px; text-align: center; background: #E3F6F1; border-bottom: 1px solid #DCDDE8">Unlimited</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">1</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">5</td><td style="padding: 15px 14px; text-align: center; background: #E4E0FE; font-weight: 600; border-bottom: 1px solid #CFC8FD">Unlimited</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">Unlimited</td></tr>
+<tr><th scope="row" style="padding: 15px 20px; font-weight: 500; border-bottom: 1px solid #DCDDE8">Questionnaires and surveys</th><td style="padding: 15px 14px; text-align: center; background: #E3F6F1; border-bottom: 1px solid #DCDDE8">Unlimited</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">1</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">10</td><td style="padding: 15px 14px; text-align: center; background: #E4E0FE; font-weight: 600; border-bottom: 1px solid #CFC8FD">Unlimited</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">Unlimited</td></tr>
+<tr><th scope="row" style="padding: 15px 20px; font-weight: 500; border-bottom: 1px solid #DCDDE8">Answer scoring and routing</th><td style="padding: 15px 14px; text-align: center; background: #E3F6F1; border-bottom: 1px solid #DCDDE8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B6B56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6B7085" stroke-width="2" stroke-linecap="round" role="img" aria-label="Not included"><path d="M8 12h8"></path></svg></td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B6B56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></td><td style="padding: 15px 14px; text-align: center; background: #E4E0FE; font-weight: 600; border-bottom: 1px solid #CFC8FD"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B6B56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B6B56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></td></tr>
+<tr><th scope="row" style="padding: 15px 20px; font-weight: 500; border-bottom: 1px solid #DCDDE8">Outreach sequences</th><td style="padding: 15px 14px; text-align: center; background: #E3F6F1; border-bottom: 1px solid #DCDDE8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B6B56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6B7085" stroke-width="2" stroke-linecap="round" role="img" aria-label="Not included"><path d="M8 12h8"></path></svg></td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B6B56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></td><td style="padding: 15px 14px; text-align: center; background: #E4E0FE; font-weight: 600; border-bottom: 1px solid #CFC8FD"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B6B56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B6B56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></td></tr>
+<tr><th scope="row" style="padding: 15px 20px; font-weight: 500; border-bottom: 1px solid #DCDDE8">Approval workflow</th><td style="padding: 15px 14px; text-align: center; background: #E3F6F1; border-bottom: 1px solid #DCDDE8">Multi-step</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6B7085" stroke-width="2" stroke-linecap="round" role="img" aria-label="Not included"><path d="M8 12h8"></path></svg></td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6B7085" stroke-width="2" stroke-linecap="round" role="img" aria-label="Not included"><path d="M8 12h8"></path></svg></td><td style="padding: 15px 14px; text-align: center; background: #E4E0FE; font-weight: 600; border-bottom: 1px solid #CFC8FD">Multi-step</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">Multi-step</td></tr>
+<tr><th scope="row" style="padding: 15px 20px; font-weight: 500; border-bottom: 1px solid #DCDDE8">Consent and privacy log</th><td style="padding: 15px 14px; text-align: center; background: #E3F6F1; border-bottom: 1px solid #DCDDE8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B6B56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B6B56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B6B56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></td><td style="padding: 15px 14px; text-align: center; background: #E4E0FE; font-weight: 600; border-bottom: 1px solid #CFC8FD"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B6B56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B6B56" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Included"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></td></tr>
+<tr><th scope="row" style="padding: 15px 20px; font-weight: 500; border-bottom: 1px solid #DCDDE8">Support</th><td style="padding: 15px 14px; text-align: center; background: #E3F6F1; border-bottom: 1px solid #DCDDE8">Email</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">Email</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">Email</td><td style="padding: 15px 14px; text-align: center; background: #E4E0FE; font-weight: 600; border-bottom: 1px solid #CFC8FD">Priority</td><td style="padding: 15px 14px; text-align: center; border-bottom: 1px solid #DCDDE8">Named contact</td></tr>
+</tbody>
+</table>
+</div>
+<div style="margin-top: 28px; background: #E3F6F1; border-radius: 16px; padding: 22px 26px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px"><p style="margin: 0; flex: 1 1 400px; max-width: 720px"><strong>Not sure? Start with Growth.</strong> It is the first package with the approval workflow and no limits on booking pages or questionnaires. Try it free for 14 days first, or register today.</p><a href="#start" data-a="pickGrowth" style="background: #0F1222; color: #ffffff; text-decoration: none; font-weight: 600; padding: 13px 22px; border-radius: 10px">Choose Growth</a></div>
+</div>
+</section>
+
+<section id="start" style="background: #5B47F5; color: #ffffff; padding: clamp(56px, 7vw, 104px) max(5vw, 16px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 36px 72px; align-items: center">
+<div style="flex: 1 1 400px"><h2 style="margin: 0 0 18px; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.04; letter-spacing: -0.02em">See the signals in your own market</h2><p style="margin: 0; max-width: 480px; font-size: 18px">Try before you buy with the full Growth package, free for 14 days. Or register for a paid package straight away.</p></div>
+<div style="flex: 1 1 400px; min-width: 0; background: #ffffff; color: #0F1222; border-radius: 18px; padding: clamp(20px, 2.6vw, 34px)">
+<form id="trial" style="display: flex; flex-direction: column; gap: 16px">
+<div><label for="f-name" style="display: block; font-weight: 600; font-size: 16px; margin-bottom: 6px">Full name</label><input id="f-name" name="name" type="text" required autocomplete="name" style="width: 100%; min-height: 48px; border: 1.5px solid #8A8FA5; border-radius: 10px; padding: 0 14px; background: #ffffff; color: #0F1222"></div>
+<div><label for="f-mail" style="display: block; font-weight: 600; font-size: 16px; margin-bottom: 6px">Work email</label><input id="f-mail" name="email" type="email" required autocomplete="email" style="width: 100%; min-height: 48px; border: 1.5px solid #8A8FA5; border-radius: 10px; padding: 0 14px; background: #ffffff; color: #0F1222"></div>
+<div><label for="f-org" style="display: block; font-weight: 600; font-size: 16px; margin-bottom: 6px">Company</label><input id="f-org" name="company" type="text" required autocomplete="organization" style="width: 100%; min-height: 48px; border: 1.5px solid #8A8FA5; border-radius: 10px; padding: 0 14px; background: #ffffff; color: #0F1222"></div>
+<div><label for="f-plan" style="display: block; font-weight: 600; font-size: 16px; margin-bottom: 6px">Package</label><select id="f-plan" name="package" data-plan style="width: 100%; min-height: 48px; border: 1.5px solid #8A8FA5; border-radius: 10px; padding: 0 14px; background: #ffffff; color: #0F1222"><option value="Trial">Try before you buy, free for 14 days</option><option value="Starter">Starter</option><option value="Emerging">Emerging</option><option value="Growth">Growth (recommended)</option><option value="Enterprise">Enterprise</option></select></div>
+<div><label for="f-users" style="display: block; font-weight: 600; font-size: 16px; margin-bottom: 6px">Number of users</label><input id="f-users" name="users" type="number" inputmode="numeric" required min="1" step="1" style="width: 100%; min-height: 48px; border: 1.5px solid #8A8FA5; border-radius: 10px; padding: 0 14px; background: #ffffff; color: #0F1222"></div>
+<label style="display: flex; gap: 12px; align-items: center; min-height: 44px; font-size: 16px"><input name="demo" type="checkbox" style="width: 22px; height: 22px; flex: none; accent-color: #5B47F5">Also show me around in a live demo</label>
+<button type="submit" style="background: #0F1222; color: #ffffff; border: 0; border-radius: 10px; min-height: 52px; font-weight: 600"><span data-t="cta"></span></button>
+<p role="status" style="margin: 0; font-size: 15px; color: #565B70"><span data-t="formNote"></span></p>
+</form>
+</div>
+</div>
+</section>
+
+<footer style="padding: 30px max(5vw, 16px)"><div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 28px; font-size: 16px"><span><strong>ShiftR8</strong>, a ShiftOrbits product. © 2026</span><nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 0 24px"><a href="#signals" style="padding: 10px 0">Signals</a><a href="#calendar" style="padding: 10px 0">Calendar</a><a href="#surveys" style="padding: 10px 0">Surveys</a><a href="#approvals" style="padding: 10px 0">Approvals</a><a href="#pricing" style="padding: 10px 0">Pricing</a><a href="#start" style="padding: 10px 0">Start free trial</a></nav></div></footer>
+</div>
+
+<script>
+/* ===== EDIT HERE: prices in INR per user per month, and where the form goes ===== */
+const PRICES = {
+  starter:  { yearly: 799,  monthly: 999 },
+  emerging: { yearly: 1499, monthly: 1899 },
+  growth:   { yearly: 2499, monthly: 3099 }
+};
+const MIN_USERS = 3; // paid packages
+const FORM_ENDPOINT = ''; // URL that receives the sign-up as a JSON POST
+/* ================================================================================ */
+
+let state = { sig: 0, ok: {}, day: 1, slot: '', ans: [1, 0, 1], step: 1, plan: 'Trial', yearly: true };
+let note = 'We use these details only to set up your account.';
+const inr = (n) => n.toLocaleString('en-IN');
+const prices = (y) => { const k = y ? 'yearly' : 'monthly'; return { pStarter: inr(PRICES.starter[k]), pEmerging: inr(PRICES.emerging[k]), pGrowth: inr(PRICES.growth[k]), mStarter: inr(PRICES.starter[k] * MIN_USERS), mEmerging: inr(PRICES.emerging[k] * MIN_USERS), mGrowth: inr(PRICES.growth[k] * MIN_USERS) }; };
+const set = (x) => { state = { ...state, ...x }; draw(); };
+const values = () => {
+    const s = state;
+    const S = [
+      { type: 'New go-live', source: 'Press release', head: 'Fjordline Freight goes live on a new ERP', co: 'Fjordline Freight AB', meta: 'Logistics, Gothenburg, Sweden', score: 86, person: 'Erik Nyström', title: 'Head of Finance Systems', why: 'Go-live this month, in a target region, in an industry you already sell to.' },
+      { type: 'Promotion', source: 'Company news', head: 'Ingrid Solberg promoted to CIO', co: 'Halvorsen Shipping AS', meta: 'Maritime logistics, Oslo, Norway', score: 84, person: 'Ingrid Solberg', title: 'Chief Information Officer', why: 'New decision maker, promoted from IT risk, at a company that fits your profile.' },
+      { type: 'System migration', source: 'Annual report', head: 'Sarvana Pharma to replace its core system', co: 'Sarvana Pharma Ltd', meta: 'Pharmaceuticals, Hyderabad, India', score: 73, person: 'Meera Kulkarni', title: 'IT Program Lead', why: 'Migration is budgeted and the industry is regulated. The timeline is not public yet.' },
+      { type: 'Leadership change', source: 'Press release', head: 'Kestrel Foods appoints a new CFO', co: 'Kestrel Foods GmbH', meta: 'Food manufacturing, Munich, Germany', score: 69, person: 'Sofia Klein', title: 'Chief Financial Officer', why: 'New budget owner in a target country. No active project found so far.' }
+    ];
+    const ok = !!s.ok[s.sig];
+    const D = [['Mon', 11, ['10:00', '14:00', '16:30']], ['Tue', 12, ['09:30', '11:00', '15:00', '17:00']], ['Wed', 13, ['11:30', '14:30']], ['Thu', 14, ['10:30', '12:00', '16:00']]];
+    const Q = [
+      ['What do you use today?', [['Spreadsheets', 25], ['Another CRM', 30], ['Nothing yet', 15]]],
+      ['When do you want to decide?', [['This quarter', 40], ['This year', 22], ['Just looking', 5]]],
+      ['How many people sell?', [['1 to 5', 12], ['6 to 50', 24], ['Over 50', 28]]]
+    ];
+    const score = Q.reduce((t, q, i) => t + q[1][s.ans[i]][1], 0);
+    const P = ['Request sent by account owner', 'Head of Sales', 'Finance', 'Quote released to buyer'];
+    return {
+      signals: S.map((x, i) => ({ ...x, on: i === s.sig ? 'true' : 'false', line: i === s.sig ? '#5B47F5' : '#ffffff', pick: () => set({ sig: i }) })),
+      cur: S[s.sig],
+      accept: () => set({ ok: { ...s.ok, [s.sig]: !ok } }),
+      acceptBg: ok ? '#0B6B56' : '#5B47F5',
+      acceptLabel: ok ? 'Added to pipeline' : 'Accept lead',
+      acceptNote: ok ? 'In your pipeline under New. Click again to undo.' : 'Nothing enters the CRM until you accept it.',
+      days: D.map((d, i) => ({ wd: d[0], n: d[1], on: i === s.day ? 'true' : 'false', bg: i === s.day ? '#5B47F5' : '#ffffff', fg: i === s.day ? '#ffffff' : '#0F1222', pick: () => set({ day: i }) })),
+      slots: D[s.day][2].map((t) => ({ t, pick: () => set({ slot: t }) })),
+      booked: !!s.slot, notBooked: !s.slot,
+      slotText: D[s.day][0] + ' ' + D[s.day][1] + ' January, ' + s.slot,
+      rebook: () => set({ slot: '' }),
+      questions: Q.map((q, i) => ({ q: q[0], opts: q[1].map((o, j) => { const on = s.ans[i] === j; return { t: o[0], on: on ? 'true' : 'false', bg: on ? '#0B6B56' : '#ffffff', fg: on ? '#ffffff' : '#0F1222', line: on ? '#0B6B56' : '#8FB9AE', pick: () => set({ ans: s.ans.map((a, k) => (k === i ? j : a)) }) }; }) })),
+      qScore: score,
+      qStage: score >= 75 ? 'Qualified' : score >= 50 ? 'Needs a call' : 'Nurture',
+      qNext: score >= 75 ? 'Sent to a senior rep today' : score >= 50 ? 'Task created for the account owner' : 'Added to a follow-up sequence',
+      steps: P.map((who, i) => { const done = i < s.step || s.step === 3; const now = i === s.step && s.step < 3; return { who, st: done ? (i === 0 ? 'Done' : i === 3 ? 'Released' : 'Approved') : now ? 'Waiting for decision' : i === 3 ? 'Locked' : 'Next', bg: done ? '#D3F0E8' : now ? '#5B47F5' : '#ffffff', fg: now ? '#ffffff' : '#0F1222' }; }),
+      approve: () => set({ step: s.step >= 3 ? 1 : s.step + 1 }),
+      approveLabel: s.step === 1 ? 'Approve as Head of Sales' : s.step === 2 ? 'Approve as Finance' : 'Start again',
+      ...prices(s.yearly),
+      billNote: s.yearly ? 'billed yearly' : 'billed monthly',
+      setYear: () => set({ yearly: true }), setMonth: () => set({ yearly: false }),
+      yearOn: s.yearly ? 'true' : 'false', monthOn: s.yearly ? 'false' : 'true',
+      yearBg: s.yearly ? '#0F1222' : 'transparent', yearFg: s.yearly ? '#ffffff' : '#0F1222',
+      monthBg: s.yearly ? 'transparent' : '#0F1222', monthFg: s.yearly ? '#0F1222' : '#ffffff',
+      plan: s.plan,
+      cta: s.plan === 'Trial' ? 'Start 14-day free trial' : s.plan === 'Enterprise' ? 'Talk to us' : 'Register for ' + s.plan,
+      minUsers: s.plan === 'Trial' ? 1 : MIN_USERS, usersHint: s.plan === 'Trial' ? 'How many people will try it?' : 'Minimum ' + MIN_USERS,
+      pickTrial: () => set({ plan: 'Trial' }), pickStarter: () => set({ plan: 'Starter' }), pickEmerging: () => set({ plan: 'Emerging' }),
+      pickGrowth: () => set({ plan: 'Growth' }), pickEnterprise: () => set({ plan: 'Enterprise' }),
+      formNote: note,
+    };
+};
+const lists = {
+  questions: (q, i) => `<div role="group" aria-label="${q.q}" style="margin-bottom: 20px"><div style="font-weight: 600; margin-bottom: 8px">${q.q}</div><div style="display: flex; flex-wrap: wrap; gap: 8px">${q.opts.map((o, j) => `<button type="button" data-a="questions.${i}.opts.${j}" aria-pressed="${o.on}" style="border: 1.5px solid ${o.line}; background: ${o.bg}; color: ${o.fg}; border-radius: 10px; min-height: 46px; padding: 0 16px; font-weight: 500; font-size: 16px">${o.t}</button>`).join("")}</div></div>`,
+  signals: (s, i) => `<button type="button" data-a="signals.${i}" aria-pressed="${s.on}" style="display: block; width: 100%; text-align: left; border: 2px solid ${s.line}; background: #ffffff; color: #0F1222; border-radius: 12px; padding: 13px 16px">
+<span style="display: flex; justify-content: space-between; gap: 10px; font-size: 14px"><span style="font-weight: 600; color: #4632DB">${s.type}</span><span style="color: #565B70">${s.source}</span></span>
+<span style="display: block; font-weight: 600; font-size: 16px; line-height: 1.35; margin-top: 3px">${s.head}</span>
+</button>`,
+  days: (d, i) => `<button type="button" data-a="days.${i}" aria-pressed="${d.on}" style="border: 0; border-radius: 12px; padding: 10px 4px; background: ${d.bg}; color: ${d.fg}"><span style="display: block; font-size: 15px">${d.wd}</span><span style="display: block; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 700; font-size: 26px; line-height: 1.2">${d.n}</span></button>`,
+  slots: (t, i) => `<button type="button" data-a="slots.${i}" style="border: 1.5px solid #5B47F5; border-radius: 10px; background: #ffffff; color: #4632DB; font-weight: 600; min-height: 48px">${t.t}</button>`,
+  steps: (p, i) => `<li style="display: flex; justify-content: space-between; align-items: center; gap: 14px; background: ${p.bg}; color: ${p.fg}; border-radius: 12px; padding: 14px 18px"><span style="font-weight: 600">${p.who}</span><span style="font-size: 16px; text-align: right">${p.st}</span></li>`
+};
+let v;
+const get = (path) => path.split('.').reduce((o, k) => o[k], v);
+const all = (q, f) => document.querySelectorAll(q).forEach(f);
+function draw() {
+  const focus = document.activeElement && document.activeElement.dataset.a;
+  v = values();
+  all('[data-list]', (e) => { e.innerHTML = v[e.dataset.list].map(lists[e.dataset.list]).join(''); });
+  all('[data-t]', (e) => { e.textContent = get(e.dataset.t); });
+  all('[data-if]', (e) => { e.hidden = !v[e.dataset.if]; });
+  all('[data-on]', (e) => e.setAttribute('aria-pressed', v[e.dataset.on]));
+  all('[data-css]', (e) => e.dataset.css.split(' ').forEach((c) => { const [p, k] = c.split(':'); e.style[p] = v[k]; }));
+  document.getElementById('f-plan').value = v.plan;
+  const u = document.getElementById('f-users'); u.min = v.minUsers; u.placeholder = v.usersHint;
+  if (focus) { const e = document.querySelector('[data-a="' + focus + '"]'); if (e) e.focus({ preventScroll: true }); }
+}
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-a]'); if (!b) return;
+  const x = get(b.dataset.a); (typeof x === 'function' ? x : x.pick)();
+});
+document.getElementById('f-plan').addEventListener('change', (e) => set({ plan: e.target.value }));
+document.getElementById('trial').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  if (!FORM_ENDPOINT) { note = 'Preview only: set FORM_ENDPOINT in this file before going live.'; return draw(); }
+  try {
+    const r = await fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(Object.fromEntries(new FormData(e.target))) });
+    if (!r.ok) throw new Error(r.status);
+    note = 'Thank you. Check your email for the next step.'; e.target.reset();
+  } catch (err) { note = 'That did not go through. Please try again.'; }
+  draw();
+});
+draw();
+</script>
+</body>
+</html>
