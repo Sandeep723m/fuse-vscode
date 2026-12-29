@@ -55,6 +55,7 @@ button,a {cursor:pointer; transition:background-color .2s, color .2s, transform 
 #site img {display:block; object-fit:contain}
 #site .button {font-size:16px; min-height:44px; padding:10px 21px}
 #menu {gap:6px}
+#menu .button {display:none}
 #menu a {padding:7px 14px; border-radius:var(--pill); font-size:15px; font-weight:500}
 #menu a:hover,#menu a[aria-current] {background:var(--lime)}
 #toggle {display:none; background:none; border:0; font-size:24px; width:44px; height:44px}
@@ -64,11 +65,12 @@ footer a:hover {text-decoration:underline}
 }
 @media (max-width:900px) {
   #site .wrap {min-height:72px; gap:8px}
-  #site .button {margin-left:auto; font-size:14px; padding:10px 15px}
+  #site .wrap > .button {display:none}
+  #menu .button {display:flex; margin-top:8px; font-weight:600}
   #site img {width:116px; height:auto}
   #toggle {display:block}
   #menu {display:none; position:absolute; top:100%; left:0; right:0; background:var(--soft); padding:16px; box-shadow:0 12px 18px #1c3f3a12}
-  #menu.open {display:grid}
+  #menu.open {display:grid; max-height:calc(100dvh - 73px); overflow-y:auto}
   #menu a {padding:12px 18px}
 }
 @media (max-width:767px) {
@@ -77,7 +79,6 @@ footer a:hover {text-decoration:underline}
 }
 @media (max-width:380px) {
   #site img {width:96px}
-  #site .button span {display:none}
 }
 @media (prefers-reduced-motion:no-preference) {html {scroll-behavior:smooth}}
 @media (prefers-reduced-motion:reduce) {* {transition:none!important}}
@@ -139,6 +140,8 @@ section .wrap {width:min(100%,var(--width))}
   padding:30px 0 26px;
   font-size:13px;
 }
+.footer-credit {display:inline-block; white-space:nowrap}
+.footer-credit a {color:var(--ink); font-weight:600; text-underline-offset:3px}
 .footer-social {display:flex; gap:8px}
 .footer-social a {
   display:grid;

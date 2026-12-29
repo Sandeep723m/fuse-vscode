@@ -112,6 +112,7 @@ const menu = document.querySelector('#menu');
 function showMenu(open) {
   toggle.setAttribute('aria-expanded', String(open));
   menu.classList.toggle('open', open);
+  updateMobileTrial();
   toggle.textContent = open ? '×' : '☰';
 }
 toggle.onclick = () => showMenu(!menu.classList.contains('open'));
@@ -124,7 +125,7 @@ document.addEventListener('keydown', event => {
     toggle.focus();
   }
 });
-const links = [...menu.children];
+const links = [...menu.children].filter(link => !link.classList.contains('button'));
 function updateNavigation() {
   const active = links.findLast(link => document.querySelector(link.hash).getBoundingClientRect().top <= 130);
   for (const link of links) {
@@ -134,3 +135,29 @@ function updateNavigation() {
 }
 window.addEventListener('scroll', updateNavigation, {passive:true});
 updateNavigation();
+
+// Match the compact header and ignore small changes from touch scrolling.
+const mobileLayout = matchMedia('(max-width: 900px)');
+const mobileTrial = document.querySelector('.mobile-trial');
+const secondSection = document.querySelector('main > section:nth-of-type(2)');
+const registration = document.querySelector('#start');
+const header = document.querySelector('#site');
+let lastPosition = window.scrollY;
+let scrollingDown = false;
+
+function updateMobileTrial() {
+  const position = Math.max(0, window.scrollY);
+  const delta = position - lastPosition;
+  if (Math.abs(delta) >= 5) {
+    scrollingDown = delta > 0;
+    lastPosition = position;
+  }
+  const visible = mobileLayout.matches && scrollingDown &&
+    !menu.classList.contains('open') &&
+    secondSection.getBoundingClientRect().top <= header.getBoundingClientRect().bottom &&
+    registration.getBoundingClientRect().top >= window.innerHeight;
+  mobileTrial.toggleAttribute('inert', !visible);
+}
+
+window.addEventListener('scroll', updateMobileTrial, {passive:true});
+window.addEventListener('resize', updateMobileTrial);
