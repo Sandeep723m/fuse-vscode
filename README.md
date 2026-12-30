@@ -31,3 +31,7 @@ The design reference is [Shift Orbits design system](docs/SHIFT_ORBITS_DESIGN_SY
 ## Demo and launch
 
 The dashboard, sales workflow and sample booking times are local examples. Reloading resets them. Edit prices and FORM_ENDPOINT at the top of `src/js/shiftr8.js`. Registration sends no data until a JSON POST endpoint is configured. Confirm pricing, data-handling claims and registration terms before publishing. The logo and Figtree are local, with the font license in public/assets/fonts. The two sales photos are AI-generated.
+
+## Integration showcase
+
+The eight logos illustrate possible integrations. Confirm availability before describing any connection as supported. The orbit illustration uses local SVGs from Iconify Logos (CC0) and the Outlook icon from vscode-icons (MIT, license in public/assets/images/integrations). Edit the tools in src/pages/shiftr8/sections/integrations.html and ring speeds in src/styles/routes/shiftr8.css.

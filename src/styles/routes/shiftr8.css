@@ -181,3 +181,162 @@ aside a:hover,aside a:first-of-type {background:var(--lime); color:var(--ink); f
 @media(max-width:767px) {
   [data-reveal], #dashboard[data-reveal] {--reveal-distance:14px}
 }
+
+/* Integration orbits */
+#integrations {background:var(--soft); padding:var(--space) 3%}
+.integration-card {
+  position:relative;
+  text-align:center;
+  border:clamp(5px,.7vw,10px) solid white;
+  border-radius:clamp(22px,3vw,38px);
+  background:linear-gradient(white,#fbfcfa);
+  box-shadow:0 22px 65px -32px #1c3f3a38;
+  overflow:clip;
+  container-type:inline-size;
+}
+.integration-copy {padding:clamp(32px,5vw,70px) 5% 0}
+.integration-copy strong {font-size:16px}
+.integration-copy h2 {margin:10px auto 16px}
+.integration-copy p {max-width:630px; margin:auto; color:var(--body); text-wrap:balance}
+.integration-copy a {text-decoration:underline; text-underline-offset:3px; color:var(--ink)}
+.orbit-stage {
+  --disc:clamp(24px,7.8cqw,74px);
+  position:relative;
+  aspect-ratio:2;
+  margin:clamp(24px,3vw,46px) auto 0;
+  pointer-events:none;
+}
+.integration-ring {
+  --period:90s;
+  --direction:normal;
+  position:absolute;
+  bottom:0;
+  left:50%;
+  translate:-50% 50%;
+  width:88%;
+  aspect-ratio:1;
+  border:1px solid #376d5f85;
+  border-radius:50%;
+  background:#f2f7f2;
+}
+.integration-ring:nth-child(2) {width:68%; background:#e8f2e8; --period:76s; --direction:reverse}
+.integration-ring:nth-child(3) {width:48%; background:#dfeddd; --period:62s}
+.integration-ring:nth-child(4) {width:28%; background:#d2e5cf; --period:48s; --direction:reverse}
+.integration-ring span {
+  --position:calc(var(--angle) + var(--opposite,0deg));
+  position:absolute;
+  inset:0;
+  rotate:var(--position);
+}
+.integration-ring span > * {
+  position:absolute;
+  top:0;
+  left:50%;
+  translate:-50% -50%;
+  rotate:calc(-1 * var(--position));
+  width:var(--disc);
+  height:var(--disc);
+  padding:calc(var(--disc) * .21);
+  object-fit:contain;
+  border-radius:50%;
+  background:white;
+  box-shadow:0 4px 16px #1c3f3a12;
+}
+.integration-ring img[alt="SAP Business One"] {padding:calc(var(--disc) * .14)}
+.integration-ring .compact-logo {
+  display:grid;
+  place-items:center;
+  padding:0;
+}
+.compact-logo img {width:46%; height:46%; object-fit:contain}
+.orbit-hub {
+  position:absolute;
+  left:50%;
+  bottom:1cqw;
+  translate:-50% 0;
+  width:min(7.5cqw,94px);
+  padding:min(1cqw,14px);
+  border-radius:28%;
+  background:var(--ink);
+}
+.orbit-toggle {
+  position:absolute;
+  right:12px;
+  top:12px;
+  width:44px;
+  height:44px;
+  border:1px solid var(--line);
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  background:white;
+}
+.orbit-toggle:hover {background:var(--lime)}
+.integration-card:not(.paused) .play,.integration-card.paused .pause {display:none}
+@media (prefers-reduced-motion:no-preference) {
+  .integration-ring,.integration-ring span > * {
+    animation:orbit-turn var(--period) linear infinite var(--direction) paused;
+  }
+  .integration-ring span > * {animation-name:orbit-counterturn}
+  .integration-card.in-view:not(.paused) :is(.integration-ring,.integration-ring span > *) {animation-play-state:running}
+}
+@keyframes orbit-turn {to {transform:rotate(1turn)}}
+@keyframes orbit-counterturn {to {transform:rotate(-1turn)}}
+@media (prefers-reduced-motion:reduce) {.orbit-toggle {display:none}}
+@container (max-width:850px) {
+  .orbit-toggle {top:6px; right:6px; bottom:auto}
+  .integration-copy {padding-top:36px}
+  .integration-copy h2 {font-size:clamp(28px,7cqw,36px)}
+  .orbit-stage {--disc:8.6cqw}
+}
+
+#faq {background:var(--soft)}
+.faq-layout {
+  display:grid;
+  grid-template-columns:1fr 1.8fr;
+  gap:clamp(36px,6vw,84px);
+}
+.faq-layout h2 {max-width:14ch}
+.faq-layout p {color:var(--body); margin:16px 0 0}
+.faq-layout a {color:var(--ink); font-weight:600; text-decoration:underline; text-underline-offset:3px}
+.faq-list {display:grid; gap:12px; align-content:start}
+.faq-list details {
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:0 24px;
+}
+.faq-list summary {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:16px;
+  cursor:pointer;
+  list-style:none;
+  padding:20px 0;
+  font-size:20px;
+  font-weight:500;
+  line-height:1.3;
+  letter-spacing:-.02em;
+}
+.faq-list summary::-webkit-details-marker {display:none}
+.faq-list summary::after {
+  content:"";
+  flex:0 0 34px;
+  height:34px;
+  border-radius:50%;
+  --bar:linear-gradient(var(--ink),var(--ink));
+  background:var(--bar) center/14px 2px no-repeat,
+             var(--bar) center/2px 14px no-repeat var(--tint);
+  transition:background-color .2s, background-size .2s;
+}
+.faq-list summary:hover::after,.faq-list details[open] summary::after {background-color:var(--lime)}
+.faq-list details[open] summary::after {background-size:14px 2px,2px 0}
+.faq-list p {margin:0; padding:0 48px 24px 0; line-height:1.6}
+@media(max-width:900px) {
+  .faq-layout {grid-template-columns:1fr; gap:28px}
+  .faq-layout h2 {max-width:none}
+  .faq-list details {padding:0 16px}
+  .faq-list summary {font-size:18px; gap:12px; padding:16px 0}
+  .faq-list p {padding:0 0 20px}
+}
