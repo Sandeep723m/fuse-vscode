@@ -123,13 +123,11 @@ section .wrap {width:min(100%,var(--width))}
 .footer-links a:hover {color:var(--ink)}
 .footer-wordmark {
   width:72%;
-  aspect-ratio:2176/723;
-  /* Offset the transparent lower edge of the logo, leaving an 8px gap. */
-  transform:translateY(calc(13% - 8px));
+  aspect-ratio:561/171;
   margin:clamp(20px,2vw,32px) auto 0;
   background:linear-gradient(to bottom, rgb(14 104 70 / 3%), rgb(14 104 70 / 14%));
-  -webkit-mask:url("/assets/images/shift%20r8%20logo.png") center/contain no-repeat;
-  mask:url("/assets/images/shift%20r8%20logo.png") center/contain no-repeat;
+  -webkit-mask:url("/assets/images/Shift_Logo_Deep_Green.svg") center/contain no-repeat;
+  mask:url("/assets/images/Shift_Logo_Deep_Green.svg") center/contain no-repeat;
 }
 .footer-bottom {
   display:flex;
