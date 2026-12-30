@@ -172,14 +172,41 @@ aside a:hover,aside a:first-of-type {background:var(--lime); color:var(--ink); f
   line-height:1.1;
 }
 
+@media screen and (prefers-reduced-motion:no-preference) {
+  #dashboard {--entrance:dashboard-arrive}
+  @keyframes dashboard-arrive {
+    from {opacity:0; transform:perspective(1400px) translateY(var(--reveal-distance)) rotateX(6deg) scale(.94)}
+    to {opacity:1; transform:perspective(1400px) translateY(0) rotateX(0) scale(1)}
+  }
+  .is-revealing .metric:nth-child(2) {--step:90ms}
+  .is-revealing .metric:nth-child(3) {--step:180ms}
+  .is-revealing .metric {
+    --reveal-distance:16px;
+    animation:shift-reveal 650ms var(--ease-in-view) calc(var(--reveal-delay) + 200ms + var(--step,0ms)) backwards;
+  }
+  .is-revealing .spark, h1.is-revealing svg {
+    animation:draw-across 680ms var(--ease-in-view) calc(var(--reveal-delay) + 340ms + var(--step,0ms)) backwards;
+  }
+  @keyframes draw-across {
+    from {clip-path:inset(0 100% 0 0)}
+    to {clip-path:inset(0)}
+  }
+  .team[data-reveal] {--entrance:photo-arrive; --reveal-duration:1150ms}
+  @keyframes photo-arrive {
+    from {opacity:0; clip-path:inset(10% 4% 30% round var(--radius)); translate:0 var(--reveal-distance,24px)}
+    to {opacity:1; clip-path:inset(0 round var(--radius)); translate:0 0}
+  }
+}
 #dashboard[data-reveal] {
-  --reveal-duration:1200ms;
+  --reveal-duration:1300ms;
   --reveal-distance:40px;
   --reveal-scale:.975;
   transform-origin:center top;
 }
 @media(max-width:767px) {
   [data-reveal], #dashboard[data-reveal] {--reveal-distance:14px}
+  #dashboard[data-reveal] {--entrance:shift-reveal}
+  [data-reveal="card"] {--reveal-scale:.98}
 }
 
 /* Integration orbits */

@@ -9,11 +9,15 @@ if ('IntersectionObserver' in window && !reducedMotion.matches) {
       observer.unobserve(target);
       if (target.matches(':focus-within')) continue;
 
-      const group = target.closest('section, footer');
+      // Give each card row its own sequence, independent of the section title.
+      const cards = target.dataset.reveal === 'card';
+      const group = cards ? target.parentElement : target.closest('section, footer');
       const index = groups.get(group) || 0;
       groups.set(group, index + 1);
       // Cap the stagger so later cards never have to wait for a whole row.
-      const delay = 120 + Math.min(index, 4) * 105;
+      const delay = cards
+        ? 150 + Math.min(index, 4) * 125
+        : 80 + Math.min(index, 3) * 105;
       target.style.setProperty('--reveal-delay', delay + 'ms');
       target.classList.add('is-revealing');
     }
@@ -24,12 +28,14 @@ if ('IntersectionObserver' in window && !reducedMotion.matches) {
     block.style.removeProperty('--reveal-delay');
   }
   document.addEventListener('animationend', event => {
-    if (event.animationName === 'shift-reveal') finish(event.target);
+    if (event.target.matches('[data-reveal].is-revealing')) finish(event.target);
   });
-  document.addEventListener('focusin', event => {
+  function finishOnInteraction(event) {
     const block = event.target.closest('.is-revealing');
     if (block) finish(block);
-  });
+  }
+  document.addEventListener('focusin', finishOnInteraction);
+  document.addEventListener('pointerdown', finishOnInteraction);
   document.querySelectorAll('[data-reveal]').forEach(block => observer.observe(block));
   reducedMotion.addEventListener('change', () => {
     observer.disconnect();
